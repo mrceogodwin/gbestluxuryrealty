@@ -727,3 +727,61 @@ test('admin client activity shows full-width client profiles, presence and read 
   assert.match(dashboard, /setInterval\(\(\)=>postPresence/);
   assert.match(clientApi, /sender_type IN \('admin','staff','agent'\)/);
 });
+
+
+test('G-BEST homepage keeps authored defaults available when a tenant CMS section is missing', async () => {
+  const home = await source('app/page.js');
+  const defaults = await source('lib/homepage-content.js');
+  assert.match(home, /HOMEPAGE_DEFAULTS/);
+  assert.match(home, /SetHomepage\(previous=>\(\{\.\.\.previous,\.\.\.d\.sections/);
+  assert.match(defaults, /export const HOMEPAGE_DEFAULTS/);
+});
+
+test('G-BEST homepage property search filters the published inventory by location, type and price', async () => {
+  const home = await source('app/page.js');
+  assert.match(home, /className="gb-home-search"/);
+  assert.match(home, /priceRange==='under50'/);
+  assert.match(home, /priceRange==='50to150'/);
+  assert.match(home, /priceRange==='150to500'/);
+  assert.match(home, /priceRange==='over500'/);
+  assert.match(home, /SetPriceRange\(e\.target\.value\)/);
+  assert.match(home, /POPULAR LOCATIONS/);
+});
+
+test('G-BEST homepage hides secondary property rails when no matching published listings exist', async () => {
+  const home = await source('app/page.js');
+  assert.match(home, /affordableProperties\.length>2\|\|landProperties\.length>0\|\|premiumProperties\.length>0/);
+  assert.match(home, /landProperties\.length>0&&renderPropertyRail/);
+  assert.match(home, /premiumProperties\.length>0&&renderPropertyRail/);
+});
+
+test('G-BEST service cards use bundled vector artwork rather than missing image placeholders', async () => {
+  const home = await source('app/page.js');
+  assert.match(home, /marketing-service-visual/);
+  assert.match(home, /serviceIconPaths/);
+  assert.doesNotMatch(home, /gbest-experience-[1-5]\.webp/);
+});
+
+test('G-BEST social spotlight uses company media or a YouTube channel poster, not unrelated default reel footage', async () => {
+  const home = await source('app/page.js');
+  assert.match(home, /const DEFAULT_SOCIAL_REELS=\[\]/);
+  assert.match(home, /companyVideo\?\.video_url/);
+  assert.match(home, /social-video-poster/);
+});
+
+test('G-BEST footer exposes services, properties, company and support navigation groups', async () => {
+  const home = await source('app/page.js');
+  assert.match(home, /gbest-footer-link-groups/);
+  assert.match(home, /PROPERTIES/);
+  assert.match(home, /SERVICES/);
+  assert.match(home, /COMPANY/);
+  assert.match(home, /SUPPORT/);
+});
+
+test('G-BEST Preview tenant routing only accepts the current deployment or explicitly configured branch hosts', async () => {
+  const tenants = await source('lib/site-tenants.js');
+  assert.match(tenants, /process\.env\.VERCEL_ENV==='preview'/);
+  assert.match(tenants, /configuredPreviewHosts\.has\(hostname\)/);
+  assert.match(tenants, /hostname===vercelPreviewHostname/);
+  assert.doesNotMatch(tenants, /hostname\.endsWith\('\.vercel\.app'\)/);
+});
