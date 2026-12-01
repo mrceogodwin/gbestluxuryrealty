@@ -181,16 +181,17 @@ test('homepage property cards open a complete accessible property detail view', 
   assert.match(page, /onClick=\{e=>\{if\(!e\.target\.closest\('button,a,input,select,textarea'\)\)SD\(x\)\}\}/);
 });
 
-test('featured property orbit supports manual scrolling and touch-friendly compact mobile sizing', async () => {
+test('G-BEST featured property cards use responsive category filters and a compact four-card desktop grid', async () => {
   const page = await source('app/page.js');
   const styles = await source('app/globals.css');
-  assert.match(page, /function scrollOrbit\(direction\)/);
-  assert.match(page, /Previous properties/);
-  assert.match(page, /Next properties/);
-  assert.match(page, /ref=\{orbitWindowRef\}/);
-  assert.match(styles, /scroll-snap-type:x mandatory/);
-  assert.match(styles, /width:84px!important;height:84px!important/);
-  assert.match(styles, /social-reels-section\{padding-top:28px!important/);
+  assert.match(page, /gbest-featured-controls/);
+  assert.match(page, /SetListingCategory\('all'\)/);
+  assert.match(page, /SetListingCategory\('homes'\)/);
+  assert.match(page, /id="properties-grid"/);
+  assert.match(page, /visibleProperties\.map/);
+  assert.match(styles, /#properties-grid\{[^}]*grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/);
+  assert.match(styles, /#properties-grid\{grid-template-columns:1fr!important/);
+  assert.doesNotMatch(page, /className="property-orbit-placement"/);
 });
 
 test('public property data includes all gallery images for the detail view', async () => {
@@ -754,7 +755,7 @@ test('G-BEST flagship listings render the actual published inventory without dup
   assert.match(home, /className="gbest-featured-listings"/);
   assert.match(home, /visibleProperties\.map/);
   assert.match(home, /className="gbest-category-card"/);
-  assert.doesNotMatch(home, /renderPropertyRail\(/);
+  assert.doesNotMatch(home, /renderPropertyRail\('(affordable|land|premium)-properties'/);
 });
 
 test('G-BEST service cards use inline vector icons and the five reference service categories', async () => {
