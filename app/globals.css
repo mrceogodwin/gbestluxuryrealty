@@ -5962,3 +5962,334 @@ body:has(.gbest-site-root){background:#e8eee7!important}
  .gbest-site-root .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .gbest-site-root .gbest-footer-bottom{flex-direction:column!important;text-align:center!important}
 }
+
+/* ==========================================================================
+   G-BEST REFERENCE REBUILD — LUXURY PROPERTY HOME
+   Recreates the supplied homepage structure; scoped to the public homepage.
+   ========================================================================== */
+body:has(.gbest-site-root){background:#e9eee7!important}
+.gbest-site-root{
+  width:min(calc(100% - 48px),1560px)!important;max-width:1560px!important;
+  margin:20px auto!important;border:1px solid rgba(10,48,30,.12)!important;
+  border-radius:13px!important;overflow:clip!important;background:#f7f4e9!important;
+  box-shadow:0 20px 75px rgba(5,39,23,.15)!important;color:#112d20!important;
+  font-family:Inter,Arial,sans-serif!important;
+}
+.gbest-site-root *{box-sizing:border-box}
+.gbest-site-root .gbest-contact-row{
+  min-height:48px!important;padding:5px clamp(18px,3.4vw,48px)!important;
+  display:grid!important;grid-template-columns:minmax(160px,210px) minmax(180px,1fr) auto!important;
+  align-items:center!important;gap:18px!important;background:#062d1e!important;color:#f7f4e9!important;
+  border-bottom:1px solid rgba(225,195,113,.22)!important;
+}
+.gbest-site-root .gbest-contact-row .gbest-brand-lockup{display:flex!important;align-items:center!important;gap:8px!important;color:#fffdf6!important}
+.gbest-site-root .gbest-contact-row .gbest-lockup-mark{width:38px!important;height:36px!important;color:#e5c16b!important}
+.gbest-site-root .gbest-contact-row .gbest-brand-logo-image{width:125px!important;height:38px!important;max-width:145px!important;object-fit:contain!important}
+.gbest-site-root .gbest-contact-row .gbest-lockup-type b{display:block!important;color:#fffdf6!important;font:800 21px/.9 'Barlow Condensed',sans-serif!important;letter-spacing:.02em!important}
+.gbest-site-root .gbest-contact-row .gbest-lockup-type small{display:block!important;margin-top:4px!important;color:#c9c29a!important;font:700 7px/1.2 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.gbest-site-root .gbest-company-promise{justify-self:center!important;color:#e1d4a9!important;font:600 9px 'DM Mono',monospace!important;letter-spacing:.04em!important;text-align:center!important}
+.gbest-site-root .gbest-contact-links{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:16px!important;white-space:nowrap!important;color:#f1f1e8!important;font-size:9px!important}
+.gbest-site-root .gbest-contact-links a{color:#f1f1e8!important}
+.gbest-site-root .gbest-contact-links a:hover{color:#e8c76d!important}
+.gbest-site-root .gbest-main-nav{
+  height:52px!important;min-height:52px!important;padding:0 clamp(18px,3.4vw,48px)!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;
+  background:#073724!important;color:#fffdf6!important;border:0!important;border-bottom:1px solid rgba(232,198,111,.28)!important;
+  box-shadow:none!important;position:relative!important;z-index:20!important;
+}
+.gbest-site-root .gbest-main-nav-links,.gbest-site-root .gbest-main-nav-actions{display:flex!important;align-items:center!important;gap:clamp(10px,1.55vw,23px)!important;min-width:0!important;white-space:nowrap!important}
+.gbest-site-root .gbest-main-nav-links a{position:relative!important;color:#f1f2e8!important;font-size:10px!important;font-weight:700!important;padding:18px 0!important}
+.gbest-site-root .gbest-main-nav-links a:hover,.gbest-site-root .gbest-main-nav-links a.is-active{color:#e8c76d!important}
+.gbest-site-root .gbest-main-nav-links a.is-active:after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:#e8c76d}
+.gbest-site-root .gbest-main-nav-actions{gap:9px!important}
+.gbest-site-root .gbest-main-nav-actions .gbest-nav-search{color:#fffdf6!important;font-size:22px!important;line-height:1!important;padding:5px 8px!important}
+.gbest-site-root .gbest-main-nav-actions .nav-register{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:34px!important;
+  padding:0 13px!important;border:1px solid rgba(245,235,203,.55)!important;border-radius:5px!important;
+  background:transparent!important;color:#fffdf6!important;font-size:8px!important;font-weight:800!important;
+}
+.gbest-site-root .gbest-main-nav-actions .navbtn{
+  min-height:35px!important;padding:0 14px!important;border:1px solid #e8c66f!important;border-radius:5px!important;
+  background:#e8c66f!important;color:#173b29!important;box-shadow:none!important;font-size:8px!important;font-weight:900!important;
+}
+.gbest-site-root .gbest-flagship-hero{
+  position:relative!important;isolation:isolate!important;height:clamp(320px,29vw,445px)!important;min-height:320px!important;
+  max-height:445px!important;overflow:hidden!important;background:#082b1c!important;color:#fffdf6!important;
+}
+.gbest-site-root .gbest-hero-picture{position:absolute!important;inset:0!important;z-index:-2!important;display:block!important}
+.gbest-site-root .gbest-hero-picture img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 53%!important}
+.gbest-site-root .gbest-hero-shade{position:absolute!important;inset:0!important;z-index:-1!important;background:linear-gradient(90deg,rgba(2,31,20,.95) 0%,rgba(3,37,24,.83) 33%,rgba(4,38,25,.33) 58%,rgba(3,27,18,.06) 100%)!important}
+.gbest-site-root .gbest-hero-copy{width:min(600px,51%)!important;padding:clamp(38px,4.4vw,67px) 0 40px clamp(25px,4.4vw,68px)!important}
+.gbest-site-root .gbest-hero-eyebrow{margin:0 0 15px!important;color:#e9cb76!important;font:800 9px 'DM Mono',monospace!important;letter-spacing:.15em!important}
+.gbest-site-root .gbest-hero-copy h1{max-width:580px!important;margin:0 0 14px!important;color:#fffdf7!important;font:700 clamp(43px,5.2vw,73px)/.99 'Playfair Display',Georgia,serif!important;letter-spacing:-.05em!important;text-transform:none!important}
+.gbest-site-root .gbest-hero-copy h1 em{color:#e9c96f!important;font-style:italic!important}
+.gbest-site-root .gbest-hero-description{max-width:460px!important;margin:0 0 18px!important;color:#edf1e8!important;font-size:12px!important;line-height:1.62!important}
+.gbest-site-root .gbest-hero-actions{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:10px!important}
+.gbest-site-root .gbest-button-gold,.gbest-site-root .gbest-button-outline{
+  min-height:40px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:14px!important;
+  padding:0 15px!important;border-radius:5px!important;font-size:9px!important;font-weight:900!important;letter-spacing:.02em!important;
+}
+.gbest-site-root .gbest-button-gold{background:#e8c66f!important;border:1px solid #e8c66f!important;color:#173b29!important}
+.gbest-site-root .gbest-button-outline{background:rgba(5,34,23,.28)!important;border:1px solid rgba(255,255,255,.78)!important;color:#fffdf6!important}
+.gbest-site-root .gbest-hero-assurance{display:flex!important;align-items:center!important;gap:8px!important;margin-top:17px!important;color:#e6ecdf!important;font-size:9px!important}
+.gbest-site-root .gbest-hero-assurance>span:first-child{width:19px!important;height:19px!important;display:grid!important;place-items:center!important;border:1px solid #dfc26e!important;border-radius:50%!important;color:#e8c66f!important}
+.gbest-site-root .gbest-hero-watch{position:absolute!important;right:9%!important;bottom:22%!important;display:flex!important;align-items:center!important;gap:10px!important;padding:8px 13px 8px 8px!important;border:1px solid rgba(255,255,255,.5)!important;border-radius:30px!important;background:rgba(3,36,23,.72)!important;color:#fffdf6!important;backdrop-filter:blur(6px)!important}
+.gbest-site-root .gbest-play{width:34px!important;height:34px!important;display:grid!important;place-items:center!important;border:1px solid #e8c66f!important;border-radius:50%!important;color:#e8c66f!important}
+.gbest-site-root .gbest-hero-watch b{display:block!important;font-size:9px!important}
+.gbest-site-root .gbest-hero-watch small{display:block!important;margin-top:3px!important;color:#d1dbcd!important;font-size:7px!important}
+.gbest-site-root .gbest-hero-location{position:absolute!important;right:30px!important;bottom:13px!important;color:#f3e9c9!important;font:700 7px 'DM Mono',monospace!important;letter-spacing:.12em!important}
+.gbest-site-root .gbest-search-wrap{position:relative!important;z-index:8!important;padding:0 30px!important;margin-top:-21px!important;background:transparent!important}
+.gbest-site-root .gbest-search-panel{max-width:1450px!important;margin:0 auto!important;padding:12px 13px 10px!important;border:1px solid rgba(255,255,255,.62)!important;border-radius:12px!important;background:#fffdf7!important;box-shadow:0 13px 34px rgba(9,45,27,.2)!important}
+.gbest-site-root .gbest-search-tabs{display:flex!important;align-items:center!important;gap:4px!important;margin-bottom:8px!important;padding-bottom:8px!important;border-bottom:1px solid #e7e9dd!important}
+.gbest-site-root .gbest-search-tabs a{min-width:64px!important;min-height:30px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:0 12px!important;border-radius:5px!important;color:#345442!important;font-size:9px!important;font-weight:800!important}
+.gbest-site-root .gbest-search-tabs a.active{background:#e8c66f!important;color:#143b29!important}
+.gbest-site-root .gbest-search-fields{display:grid!important;grid-template-columns:minmax(185px,1.45fr) minmax(130px,.8fr) minmax(130px,.8fr) minmax(105px,.65fr) 155px!important;gap:7px!important;align-items:stretch!important}
+.gbest-site-root .gbest-search-fields label{min-width:0!important;min-height:50px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:4px!important;padding:7px 10px!important;border:1px solid #dce3d9!important;border-radius:5px!important;background:#fff!important}
+.gbest-site-root .gbest-search-fields label small{color:#77836e!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.1em!important}
+.gbest-site-root .gbest-search-fields input,.gbest-site-root .gbest-search-fields select{width:100%!important;min-width:0!important;padding:0!important;border:0!important;outline:0!important;background:transparent!important;color:#1a3b2b!important;font-size:9px!important;font-weight:700!important}
+.gbest-site-root .gbest-search-fields>button{min-height:50px!important;padding:0 12px!important;border:0!important;border-radius:5px!important;background:#0c452e!important;color:#fffdf6!important;font-size:8px!important;font-weight:900!important;letter-spacing:.05em!important}
+.gbest-site-root .gbest-search-fields>button span{margin-left:8px!important;color:#e8c66f!important;font-size:14px!important}
+.gbest-site-root .gbest-popular-locations{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:6px!important;margin-top:9px!important;padding-top:8px!important;border-top:1px solid #edf0e8!important}
+.gbest-site-root .gbest-popular-locations>b{margin-right:3px!important;color:#77836e!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.1em!important}
+.gbest-site-root .gbest-popular-locations button{padding:5px 8px!important;border:1px solid #e1e7dd!important;border-radius:30px!important;background:#f8f9f4!important;color:#42634c!important;font-size:7px!important;font-weight:700!important}
+.gbest-site-root .gbest-trust-strip{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;padding:19px clamp(18px,3.3vw,48px)!important;background:#0a3a28!important;color:#fffdf6!important}
+.gbest-site-root .gbest-trust-strip>div{min-width:0!important;display:flex!important;align-items:center!important;gap:11px!important;padding:5px 15px!important;border-right:1px solid rgba(255,255,255,.2)!important}
+.gbest-site-root .gbest-trust-strip>div:last-child{border-right:0!important}
+.gbest-site-root .gbest-trust-strip>div>span{flex:0 0 27px!important;color:#e8c66f!important;font-size:25px!important;line-height:1!important;text-align:center!important}
+.gbest-site-root .gbest-trust-strip p{min-width:0!important;margin:0!important}
+.gbest-site-root .gbest-trust-strip b{display:block!important;color:#fffdf6!important;font:800 9px 'DM Sans',sans-serif!important}
+.gbest-site-root .gbest-trust-strip small{display:block!important;margin-top:3px!important;color:#d4e0d5!important;font-size:7px!important;line-height:1.35!important}
+.gbest-site-root .gbest-categories-section{padding:19px clamp(18px,3.3vw,48px) 27px!important;background:#073523!important}
+.gbest-site-root .gbest-categories-grid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:12px!important;max-width:1460px!important;margin:0 auto!important}
+.gbest-site-root .gbest-category-card{position:relative!important;min-width:0!important;height:132px!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;gap:3px!important;overflow:hidden!important;padding:13px!important;border:1px solid rgba(232,198,111,.48)!important;border-radius:8px!important;background:#17452f!important;color:#fffdf6!important;text-decoration:none!important;box-shadow:0 8px 20px rgba(0,0,0,.13)!important}
+.gbest-site-root .gbest-category-card>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;transition:transform .3s ease!important}
+.gbest-site-root .gbest-category-card:hover>img{transform:scale(1.045)!important}
+.gbest-site-root .gbest-category-shade{position:absolute!important;inset:0!important;background:linear-gradient(180deg,rgba(2,27,17,.08),rgba(2,27,17,.84))!important}
+.gbest-site-root .gbest-category-card>*:not(img):not(.gbest-category-shade){position:relative!important;z-index:1!important}
+.gbest-site-root .gbest-category-icon{color:#ebcd7a!important;font-size:19px!important;line-height:1!important}
+.gbest-site-root .gbest-category-card b{color:#fffdf6!important;font:700 15px/1.08 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-category-card small{max-width:90%!important;color:#e5ecdf!important;font-size:7px!important;line-height:1.35!important}
+.gbest-site-root .gbest-category-card i{position:absolute!important;right:13px!important;bottom:13px!important;color:#e8c66f!important;font-style:normal!important;font-size:17px!important}
+.gbest-site-root .gbest-featured-listings{padding:38px clamp(18px,3.4vw,50px) 43px!important;background:#f8f6ee!important;color:#153a29!important}
+.gbest-site-root .gbest-featured-heading{max-width:1460px!important;margin:0 auto 18px!important;display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:24px!important}
+.gbest-site-root .gbest-featured-heading .eyebrow{margin:0 0 5px!important;color:#8e945e!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.gbest-site-root .gbest-featured-heading h2{margin:0!important;color:#143b29!important;font:700 clamp(25px,3vw,37px)/1.08 'Playfair Display',Georgia,serif!important;letter-spacing:-.035em!important}
+.gbest-site-root .gbest-featured-heading>div>span{display:block!important;margin-top:7px!important;color:#647469!important;font-size:9px!important}
+.gbest-site-root .gbest-featured-controls{display:flex!important;align-items:center!important;justify-content:flex-end!important;flex-wrap:wrap!important;gap:5px!important}
+.gbest-site-root .gbest-featured-controls button{min-height:29px!important;padding:0 12px!important;border:1px solid #d9e0d5!important;border-radius:5px!important;background:#fffdf7!important;color:#31523e!important;font-size:8px!important;font-weight:800!important}
+.gbest-site-root .gbest-featured-controls button.active{background:#e8c66f!important;border-color:#e8c66f!important;color:#173b29!important}
+.gbest-site-root .gbest-featured-controls button.gbest-listing-arrow{width:30px!important;min-width:30px!important;padding:0!important;border-radius:50%!important;font-size:15px!important}
+.gbest-site-root .gbest-listing-status{max-width:1460px!important;margin:0 auto 11px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;color:#71806f!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.08em!important}
+.gbest-site-root .gbest-listing-status button{border:0!important;background:transparent!important;color:#33583e!important;font:800 8px 'DM Sans',sans-serif!important}
+.gbest-site-root #properties-grid{max-width:1460px!important;margin:0 auto!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;overflow:visible!important}
+.gbest-site-root #properties .property-card{min-width:0!important;overflow:hidden!important;border:1px solid #dce3d7!important;border-radius:8px!important;border-bottom:2px solid #d5bd78!important;background:#fffdf7!important;box-shadow:0 5px 16px rgba(10,44,26,.07)!important;transition:transform .18s ease,box-shadow .18s ease!important}
+.gbest-site-root #properties .property-card:hover{transform:translateY(-3px)!important;box-shadow:0 12px 24px rgba(10,44,26,.12)!important}
+.gbest-site-root #properties .photo-wrap{height:154px!important;overflow:hidden!important;background:#d8dfd4!important}
+.gbest-site-root #properties .photo-wrap img{width:100%!important;height:100%!important;object-fit:cover!important}
+.gbest-site-root #properties .photo-wrap .property-tag{top:9px!important;left:9px!important;padding:5px 8px!important;border:0!important;border-radius:4px!important;background:#e9c96e!important;color:#173b29!important;font:800 7px 'DM Mono',monospace!important}
+.gbest-site-root #properties .property-availability{top:9px!important;right:9px!important;padding:5px 8px!important;border-radius:4px!important;background:#0a4a31!important;color:#fff!important;font-size:7px!important;font-weight:900!important}
+.gbest-site-root #properties .save-property{top:auto!important;right:9px!important;bottom:9px!important;min-height:28px!important;padding:0 8px!important;border:1px solid rgba(255,255,255,.6)!important;border-radius:50%!important;background:rgba(5,40,25,.74)!important;color:#fff!important;font-size:10px!important}
+.gbest-site-root #properties .pad{padding:11px 12px 12px!important}
+.gbest-site-root #properties .pad .loc{display:block!important;min-height:20px!important;color:#69766b!important;font:700 7px 'DM Mono',monospace!important}
+.gbest-site-root #properties .pad h3{min-height:36px!important;margin:5px 0 7px!important;color:#173b2b!important;font:700 14px/1.17 'Playfair Display',Georgia,serif!important}
+.gbest-site-root #properties .pad>p{min-height:0!important;max-height:30px!important;overflow:hidden!important;color:#68756b!important;font-size:8px!important;line-height:1.4!important}
+.gbest-site-root #properties .facts{display:flex!important;flex-wrap:wrap!important;gap:9px!important;margin:9px 0!important;padding:7px 0!important;border-top:1px solid #edf0e8!important;border-bottom:1px solid #edf0e8!important;color:#516b57!important;font-size:7px!important}
+.gbest-site-root #properties .price{margin:8px 0!important;color:#163d2b!important;font-size:13px!important;font-weight:900!important}
+.gbest-site-root #properties .property-id-inline{display:none!important}
+.gbest-site-root #properties .property-card-actions{display:grid!important;grid-template-columns:1.15fr .85fr!important;gap:6px!important}
+.gbest-site-root #properties .property-card-actions button{min-height:31px!important;border-radius:4px!important;font-size:7px!important;font-weight:900!important}
+.gbest-site-root #properties .view-property-button{border:1px solid #0d4a31!important;background:#fff!important;color:#0d4a31!important}
+.gbest-site-root #properties .property-booking-cta{border:1px solid #e8c66f!important;background:#e8c66f!important;color:#173b29!important}
+.gbest-site-root .listing-status-message{max-width:1460px!important;margin:10px auto!important;color:#7a806d!important;font-size:9px!important}
+.gbest-site-root .empty-state{grid-column:1/-1!important;padding:22px!important;border:1px dashed #cbd6c8!important;border-radius:7px!important;background:#fffdf8!important;color:#5e6d62!important;text-align:center!important}
+.gbest-site-root #properties .note{max-width:1460px!important;margin:15px auto 0!important;color:#798276!important;font-size:7px!important}
+.gbest-site-root .section.booking{
+  width:100%!important;max-width:none!important;margin:0!important;padding:30px clamp(18px,3.4vw,50px)!important;
+  display:grid!important;grid-template-columns:minmax(260px,.82fr) minmax(0,1.18fr)!important;gap:15px!important;
+  background:#0a3827!important;color:#fffdf6!important;
+}
+.gbest-site-root .booking-copy{position:relative!important;min-width:0!important;padding:24px 22px 16px!important;overflow:hidden!important;border:1px solid rgba(232,198,111,.28)!important;border-radius:8px!important;background:#0b402c!important;color:#fffdf6!important}
+.gbest-site-root .booking-copy .eyebrow{color:#e8c66f!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.gbest-site-root .booking-copy h2{max-width:440px!important;margin:8px 0 8px!important;color:#fffdf6!important;font:700 clamp(25px,3vw,37px)/1.04 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .booking-copy>p:not(.eyebrow){max-width:420px!important;color:#d7e4d8!important;font-size:10px!important;line-height:1.55!important}
+.gbest-site-root .booking-copy:after{content:"";display:block;width:100%!important;height:150px!important;margin-top:16px!important;border-radius:6px!important;background:url('https://www.trademe.co.nz/contentstack/images/v3/assets/blt8ede3f648df7664a/bltfe260eb193a05356/64c9ebb24415023af3ac3fd4/building-inspector.jpg?fit=max&format=webp&quality=85&width=1200') center 43%/cover no-repeat!important}
+.gbest-site-root .booking .formbox{min-width:0!important;margin:0!important;padding:18px 19px!important;border:1px solid #e2e2d5!important;border-radius:9px!important;background:#fffdf7!important;color:#173b2b!important;box-shadow:0 8px 24px rgba(0,0,0,.12)!important}
+.gbest-site-root .booking .formbox>.eyebrow{margin:0 0 4px!important;color:#82914c!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.12em!important}
+.gbest-site-root .booking .formbox h3{margin:0 0 6px!important;color:#173b2b!important;font:700 23px/1.12 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .booking .formbox .form-intro{margin:6px 0!important;color:#667469!important;font-size:8px!important;line-height:1.48!important}
+.gbest-site-root .booking .formbox form{display:grid!important;grid-template-columns:1fr 1fr!important;gap:9px!important;margin-top:10px!important}
+.gbest-site-root .booking .formbox form>label{min-width:0!important;display:flex!important;flex-direction:column!important;gap:4px!important;color:#425a48!important;font-size:8px!important;font-weight:800!important}
+.gbest-site-root .booking .formbox form>label:first-child,.gbest-site-root .booking .formbox form>label:nth-of-type(3),.gbest-site-root .booking .formbox form>label:nth-of-type(5),.gbest-site-root .booking .formbox form>label.consent,.gbest-site-root .booking .formbox form>button,.gbest-site-root .booking .formbox form>.status,.gbest-site-root .booking .formbox form>.fine{grid-column:1/-1!important}
+.gbest-site-root .booking .formbox .two{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;min-width:0!important}
+.gbest-site-root .booking .formbox input:not([type=checkbox]),.gbest-site-root .booking .formbox select,.gbest-site-root .booking .formbox textarea{width:100%!important;min-width:0!important;min-height:34px!important;padding:7px 9px!important;border:1px solid #dce3d8!important;border-radius:4px!important;background:#fff!important;color:#173b2b!important;font-size:9px!important}
+.gbest-site-root .booking .formbox textarea{min-height:52px!important}
+.gbest-site-root .booking .formbox .submit{min-height:38px!important;border:0!important;border-radius:5px!important;background:#d9ed79!important;color:#183b29!important;font-size:8px!important;font-weight:900!important;letter-spacing:.06em!important}
+.gbest-site-root .booking .formbox .field-hint,.gbest-site-root .booking .formbox .fine{color:#718071!important;font-size:7px!important;line-height:1.35!important}
+.gbest-site-root .gbest-inspection-steps{display:grid!important;grid-template-columns:1.15fr repeat(4,minmax(0,1fr))!important;align-items:center!important;gap:10px!important;padding:18px clamp(18px,3.4vw,50px)!important;background:#fffdf7!important;color:#193b2a!important;border-bottom:1px solid #e3e6da!important}
+.gbest-site-root .gbest-inspection-steps-title{font:800 13px 'Playfair Display',Georgia,serif!important;color:#173b2b!important}
+.gbest-site-root .gbest-inspection-step{min-width:0!important;display:grid!important;grid-template-columns:34px minmax(0,1fr) auto!important;align-items:center!important;gap:7px!important}
+.gbest-site-root .gbest-inspection-step>b{width:32px!important;height:32px!important;display:grid!important;place-items:center!important;border-radius:50%!important;background:#e8c66f!important;color:#173b2b!important;font:800 11px 'DM Mono',monospace!important}
+.gbest-site-root .gbest-inspection-step strong{display:block!important;color:#183b2a!important;font-size:8px!important}
+.gbest-site-root .gbest-inspection-step small{display:block!important;margin-top:3px!important;color:#687568!important;font-size:7px!important;line-height:1.4!important}
+.gbest-site-root .gbest-step-arrow{color:#b19a54!important;font-size:16px!important}
+.gbest-site-root .gbest-services-section{padding:35px clamp(18px,3.4vw,50px) 40px!important;background:#f5f2e8!important}
+.gbest-site-root .gbest-services-heading{max-width:1460px!important;margin:0 auto 16px!important;display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:20px!important}
+.gbest-site-root .gbest-services-heading .eyebrow{margin:0 0 5px!important;color:#84924e!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.gbest-site-root .gbest-services-heading h2{margin:0!important;color:#173b2b!important;font:700 clamp(26px,3vw,36px)/1.06 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-services-heading span{display:block!important;margin-top:6px!important;color:#69776b!important;font-size:9px!important}
+.gbest-site-root .gbest-services-heading>a{color:#174630!important;font-size:8px!important;font-weight:900!important;white-space:nowrap!important}
+.gbest-site-root .gbest-services-grid{max-width:1460px!important;margin:0 auto!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:9px!important}
+.gbest-site-root .gbest-service-card{min-width:0!important;min-height:157px!important;padding:15px!important;border:1px solid #dce3d8!important;border-radius:8px!important;background:#fffdf7!important;box-shadow:0 5px 15px rgba(17,52,31,.055)!important}
+.gbest-site-root .gbest-service-icon{width:37px!important;height:37px!important;display:grid!important;place-items:center!important;margin-bottom:10px!important;border-radius:8px!important;background:#eff2e6!important;color:#16442e!important}
+.gbest-site-root .gbest-service-icon svg{width:23px!important;height:23px!important}
+.gbest-site-root .gbest-service-card h3{margin:0 0 6px!important;color:#183b2a!important;font:700 15px/1.15 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-service-card p{min-height:35px!important;margin:0 0 9px!important;color:#69756a!important;font-size:8px!important;line-height:1.48!important}
+.gbest-site-root .gbest-service-card>a{display:flex!important;justify-content:space-between!important;color:#174630!important;font-size:7px!important;font-weight:900!important}
+.gbest-site-root .gbest-why-proof{display:grid!important;grid-template-columns:minmax(190px,.78fr) minmax(0,1.4fr) minmax(210px,.95fr)!important;gap:14px!important;align-items:stretch!important;padding:24px clamp(18px,3.4vw,50px)!important;background:#eaece1!important}
+.gbest-site-root .gbest-why-copy{padding:12px 9px!important}
+.gbest-site-root .gbest-why-copy .eyebrow{color:#84924e!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.gbest-site-root .gbest-why-copy h2{margin:4px 0 10px!important;color:#173b2b!important;font:700 27px/1.02 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-why-copy ul{display:grid!important;gap:7px!important;margin:0!important;padding:0!important;list-style:none!important}
+.gbest-site-root .gbest-why-copy li{position:relative!important;padding-left:17px!important;color:#4d6251!important;font-size:8px!important;line-height:1.4!important}
+.gbest-site-root .gbest-why-copy li:before{content:"✓";position:absolute!important;left:0!important;top:0!important;color:#7f9441!important;font-weight:900!important}
+.gbest-site-root .gbest-why-metrics{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;padding:5px!important;border:1px solid #d6ddcf!important;border-radius:8px!important;background:#fffdf7!important}
+.gbest-site-root .gbest-why-metrics article{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-height:81px!important;padding:7px!important;text-align:center!important;border-right:1px solid #e6e9de!important}
+.gbest-site-root .gbest-why-metrics article:nth-child(2n){border-right:0!important}
+.gbest-site-root .gbest-why-metrics b{color:#153c29!important;font:700 25px/1 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-why-metrics span{margin-top:6px!important;color:#647267!important;font-size:7px!important;font-weight:700!important}
+.gbest-site-root .gbest-why-promise{position:relative!important;padding:19px!important;border:1px solid #e5dcc0!important;border-radius:8px!important;background:#fffdf7!important;box-shadow:0 5px 14px rgba(15,45,27,.05)!important}
+.gbest-site-root .gbest-why-promise .eyebrow{color:#8c8d56!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.gbest-site-root .gbest-why-promise h3{margin:9px 0!important;color:#173b2b!important;font:700 21px/1.1 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-why-promise p:not(.eyebrow){color:#68756a!important;font-size:8px!important;line-height:1.55!important}
+.gbest-site-root .gbest-why-promise a{color:#18462f!important;font-size:8px!important;font-weight:900!important}
+.gbest-site-root .gbest-quote-mark{display:block!important;color:#c1a35e!important;font:700 40px/.8 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-why-promise blockquote{margin:8px 0 14px!important;color:#435448!important;font:italic 12px/1.5 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .gbest-market-insights{padding:36px clamp(18px,3.4vw,50px) 42px!important;background:#f9f7ef!important}
+.gbest-site-root .gbest-market-insights-heading{max-width:1460px!important;margin:0 auto 16px!important}
+.gbest-site-root .gbest-market-insights-heading h2{color:#173b2b!important;font:700 clamp(26px,3vw,37px)/1.06 'Playfair Display',Georgia,serif!important;letter-spacing:-.035em!important}
+.gbest-site-root .gbest-market-insights-heading>p{color:#69776b!important;font-size:9px!important}
+.gbest-site-root .gbest-market-insights-grid{max-width:1460px!important;margin:0 auto!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:11px!important}
+.gbest-site-root .gbest-insight-card{overflow:hidden!important;border:1px solid #dce3d8!important;border-radius:8px!important;background:#fffdf7!important;box-shadow:0 5px 17px rgba(15,48,29,.055)!important}
+.gbest-site-root .gbest-insight-media{height:143px!important;background:#173d2b!important}
+.gbest-site-root .gbest-insight-copy{padding:12px 14px!important}
+.gbest-site-root .gbest-insight-copy h3{font:700 16px/1.15 'Playfair Display',Georgia,serif!important;color:#183b2a!important}
+.gbest-site-root .gbest-insight-copy p{min-height:0!important;color:#68766a!important;font-size:8px!important;line-height:1.5!important}
+.gbest-site-root .footer-details-section{background:#f0efe4!important}
+.gbest-site-root .footer-community-panel{max-width:1460px!important;margin:0 auto!important;padding:21px clamp(18px,3.4vw,50px)!important;display:grid!important;grid-template-columns:1fr 1.1fr!important;gap:28px!important;align-items:center!important;border-top:1px solid #dce2d6!important;background:#f4f2e8!important}
+.gbest-site-root .footer-community-copy h2{color:#173b2b!important;font:700 clamp(22px,2.8vw,33px)/1.04 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .footer-community-copy>p:not(.eyebrow){color:#68766a!important;font-size:9px!important;line-height:1.55!important}
+.gbest-site-root .footer-community-panel .social-platform-icon{width:31px!important;height:31px!important;background:#0b3d29!important;border:1px solid #496b51!important;color:#e8c66f!important}
+.gbest-site-root .footer-newsletter{padding:14px 16px!important;border:1px solid #d7e1b1!important;border-radius:8px!important;background:#e8f1cc!important;box-shadow:none!important}
+.gbest-site-root .footer-newsletter h3{color:#173b2b!important;font:700 21px/1.1 'Playfair Display',Georgia,serif!important}
+.gbest-site-root .footer-newsletter>p:not(.eyebrow){color:#5f715e!important;font-size:8px!important}
+.gbest-site-root .footer-newsletter form{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:7px!important}
+.gbest-site-root .footer-newsletter input{min-width:0!important;min-height:37px!important;border:1px solid #cbd8ab!important;border-radius:4px!important;background:#fffdf7!important;font-size:9px!important}
+.gbest-site-root .footer-newsletter button{min-height:37px!important;padding:0 13px!important;border:0!important;border-radius:4px!important;background:#0d432d!important;color:#fffdf6!important;font-size:8px!important;font-weight:900!important}
+.gbest-site-root .gbest-main-footer{padding:27px clamp(18px,3.4vw,50px) 16px!important;background:#062e1f!important;color:#fffdf6!important}
+.gbest-site-root .gbest-footer-standard{max-width:1460px!important;margin:0 auto!important;display:grid!important;grid-template-columns:200px minmax(0,1fr)!important;column-gap:28px!important;row-gap:12px!important}
+.gbest-site-root .gbest-footer-logo{align-self:start!important;color:#fffdf6!important}
+.gbest-site-root .gbest-footer-logo .gbest-lockup-mark{color:#e8c66f!important}
+.gbest-site-root .gbest-footer-logo .gbest-lockup-type b{color:#fffdf6!important;font-size:23px!important}
+.gbest-site-root .gbest-footer-logo .gbest-lockup-type small{color:#d8d5b6!important}
+.gbest-site-root .gbest-footer-link-groups{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:15px!important}
+.gbest-site-root .gbest-footer-link-groups>div{display:grid!important;align-content:start!important;gap:7px!important}
+.gbest-site-root .gbest-footer-link-groups h3{margin:0 0 4px!important;color:#e8c66f!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.12em!important}
+.gbest-site-root .gbest-footer-link-groups a{color:#dce6dc!important;font-size:8px!important;line-height:1.35!important}
+.gbest-site-root .gbest-footer-link-groups a:hover{color:#e8c66f!important}
+.gbest-site-root .gbest-footer-bottom{grid-column:1/-1!important;max-width:none!important;margin:12px auto 0!important;padding-top:12px!important;border-top:1px solid rgba(255,255,255,.18)!important;display:flex!important;justify-content:space-between!important;gap:14px!important;color:#d1dbd0!important;font-size:7px!important}
+.gbest-site-root .footer-action-grid{display:none!important}
+.gbest-site-root .gbest-footer-ticker{display:none!important}
+
+/* Tablet */
+@media(max-width:1150px){
+ .gbest-site-root .gbest-contact-row{grid-template-columns:180px minmax(0,1fr)!important}
+ .gbest-site-root .gbest-company-promise{display:none!important}
+ .gbest-site-root .gbest-main-nav-links{gap:10px!important}
+ .gbest-site-root .gbest-main-nav-links a{font-size:8px!important}
+ .gbest-site-root .gbest-search-fields{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .gbest-site-root .gbest-search-fields>button{grid-column:1/-1!important}
+ .gbest-site-root .gbest-trust-strip{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .gbest-site-root .gbest-trust-strip>div:nth-child(3){border-right:0!important}
+ .gbest-site-root .gbest-categories-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .gbest-site-root #properties-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .gbest-site-root .gbest-services-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .gbest-site-root .gbest-why-proof{grid-template-columns:1fr 1.4fr!important}
+ .gbest-site-root .gbest-why-promise{grid-column:1/-1!important}
+}
+@media(max-width:760px){
+ body:has(.gbest-site-root){background:#f7f4e9!important}
+ .gbest-site-root{width:100%!important;max-width:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+ .gbest-site-root .gbest-contact-row{min-height:52px!important;padding:6px 14px!important;grid-template-columns:1fr auto!important;gap:8px!important}
+ .gbest-site-root .gbest-contact-row .gbest-lockup-mark{width:31px!important;height:31px!important}
+ .gbest-site-root .gbest-contact-row .gbest-lockup-type b{font-size:18px!important}
+ .gbest-site-root .gbest-contact-links{gap:8px!important;font-size:8px!important}
+ .gbest-site-root .gbest-contact-links a:first-child{display:none!important}
+ .gbest-site-root .gbest-contact-links span{display:none!important}
+ .gbest-site-root .gbest-main-nav{height:auto!important;min-height:47px!important;padding:7px 12px!important;gap:10px!important;overflow-x:auto!important}
+ .gbest-site-root .gbest-main-nav-links{gap:13px!important;flex:1 0 auto!important}
+ .gbest-site-root .gbest-main-nav-links a{font-size:8px!important;padding:9px 0!important}
+ .gbest-site-root .gbest-main-nav-links a:nth-child(n+4){display:none!important}
+ .gbest-site-root .gbest-main-nav-actions{flex:0 0 auto!important}
+ .gbest-site-root .gbest-main-nav-actions .nav-register{display:none!important}
+ .gbest-site-root .gbest-main-nav-actions .navbtn{min-height:31px!important;padding:0 9px!important;font-size:7px!important}
+ .gbest-site-root .gbest-flagship-hero{height:510px!important;min-height:510px!important;max-height:none!important}
+ .gbest-site-root .gbest-hero-picture img{object-position:62% center!important}
+ .gbest-site-root .gbest-hero-shade{background:linear-gradient(90deg,rgba(3,30,20,.91),rgba(3,30,20,.61) 70%,rgba(3,30,20,.22))!important}
+ .gbest-site-root .gbest-hero-copy{width:100%!important;padding:48px 20px 100px!important}
+ .gbest-site-root .gbest-hero-copy h1{font-size:clamp(42px,11vw,57px)!important}
+ .gbest-site-root .gbest-hero-description{max-width:330px!important;font-size:11px!important}
+ .gbest-site-root .gbest-hero-watch{right:14px!important;bottom:17px!important}
+ .gbest-site-root .gbest-search-wrap{padding:0 10px!important;margin-top:-16px!important}
+ .gbest-site-root .gbest-search-panel{padding:10px!important}
+ .gbest-site-root .gbest-search-tabs{justify-content:space-between!important}
+ .gbest-site-root .gbest-search-tabs a{flex:1!important;min-width:0!important;padding:0 4px!important;font-size:8px!important}
+ .gbest-site-root .gbest-search-fields{grid-template-columns:1fr!important;gap:7px!important}
+ .gbest-site-root .gbest-search-fields>button{grid-column:auto!important}
+ .gbest-site-root .gbest-popular-locations{gap:5px!important}
+ .gbest-site-root .gbest-popular-locations button{font-size:7px!important}
+ .gbest-site-root .gbest-trust-strip{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:12px 9px!important}
+ .gbest-site-root .gbest-trust-strip>div{padding:8px 6px!important;border-right:0!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
+ .gbest-site-root .gbest-trust-strip>div>span{font-size:19px!important;flex-basis:22px!important}
+ .gbest-site-root .gbest-trust-strip b{font-size:8px!important}
+ .gbest-site-root .gbest-trust-strip small{font-size:7px!important}
+ .gbest-site-root .gbest-categories-section{padding:16px 10px!important}
+ .gbest-site-root .gbest-categories-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ .gbest-site-root .gbest-category-card{height:118px!important;padding:10px!important}
+ .gbest-site-root .gbest-category-card b{font-size:13px!important}
+ .gbest-site-root .gbest-featured-listings{padding:28px 12px 32px!important}
+ .gbest-site-root .gbest-featured-heading{display:block!important}
+ .gbest-site-root .gbest-featured-heading h2{font-size:26px!important}
+ .gbest-site-root .gbest-featured-controls{justify-content:flex-start!important;margin-top:13px!important}
+ .gbest-site-root .gbest-featured-controls button{padding:0 8px!important;font-size:7px!important}
+ .gbest-site-root #properties-grid{grid-template-columns:1fr!important;gap:11px!important}
+ .gbest-site-root #properties .photo-wrap{height:205px!important}
+ .gbest-site-root .section.booking{grid-template-columns:1fr!important;padding:16px 11px!important;gap:10px!important}
+ .gbest-site-root .booking-copy{padding:19px!important}
+ .gbest-site-root .booking-copy h2{font-size:30px!important}
+ .gbest-site-root .booking-copy:after{height:130px!important}
+ .gbest-site-root .booking .formbox{padding:14px 11px!important}
+ .gbest-site-root .booking .formbox h3{font-size:20px!important}
+ .gbest-site-root .booking .formbox form{grid-template-columns:1fr!important}
+ .gbest-site-root .booking .formbox form>label,.gbest-site-root .booking .formbox form>label:first-child,.gbest-site-root .booking .formbox form>label:nth-of-type(3),.gbest-site-root .booking .formbox form>label:nth-of-type(5),.gbest-site-root .booking .formbox form>label.consent,.gbest-site-root .booking .formbox form>button,.gbest-site-root .booking .formbox form>.status,.gbest-site-root .booking .formbox form>.fine{grid-column:1!important}
+ .gbest-site-root .booking .formbox .two{grid-template-columns:1fr!important}
+ .gbest-site-root .gbest-inspection-steps{grid-template-columns:1fr 1fr!important;padding:14px 12px!important;gap:12px!important}
+ .gbest-site-root .gbest-inspection-steps-title{grid-column:1/-1!important}
+ .gbest-site-root .gbest-inspection-step{grid-template-columns:30px minmax(0,1fr)!important}
+ .gbest-site-root .gbest-inspection-step>b{width:28px!important;height:28px!important}
+ .gbest-site-root .gbest-step-arrow{display:none!important}
+ .gbest-site-root .gbest-services-section{padding:28px 12px!important}
+ .gbest-site-root .gbest-services-heading{display:block!important}
+ .gbest-site-root .gbest-services-heading>a{display:inline-block!important;margin-top:9px!important}
+ .gbest-site-root .gbest-services-grid{grid-template-columns:1fr 1fr!important;gap:7px!important}
+ .gbest-site-root .gbest-service-card{min-height:154px!important;padding:11px!important}
+ .gbest-site-root .gbest-service-card h3{font-size:13px!important}
+ .gbest-site-root .gbest-why-proof{grid-template-columns:1fr!important;padding:19px 13px!important;gap:9px!important}
+ .gbest-site-root .gbest-why-metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .gbest-site-root .gbest-market-insights{padding:28px 12px!important}
+ .gbest-site-root .gbest-market-insights-grid{grid-template-columns:1fr!important}
+ .gbest-site-root .footer-community-panel{grid-template-columns:1fr!important;padding:20px 12px!important;gap:14px!important}
+ .gbest-site-root .gbest-main-footer{padding:23px 12px 13px!important}
+ .gbest-site-root .gbest-footer-standard{grid-template-columns:1fr!important;gap:18px!important}
+ .gbest-site-root .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:17px!important}
+ .gbest-site-root .gbest-footer-bottom{flex-direction:column!important;text-align:center!important}
+}
