@@ -104,7 +104,8 @@ test('tenant fallback rejects arbitrary Vercel and production preview hostnames'
   assert.match(tenants, /process\.env\.VERCEL_ENV==='preview'/);
   assert.match(tenants, /hostname===vercelPreviewHostname/);
   assert.match(tenants, /\\.vercel\\.app\$/);
-  assert.doesNotMatch(tenants, /normalizeHostname\(process\.env\.VERCEL_URL/);
+  assert.match(tenants, /normalizeHostname\(process\.env\.VERCEL_URL/);
+  assert.match(tenants, /configuredPreviewHosts\.has\(hostname\)/);
 });
 
 test('white-label company registry resolves published branding by domain', async () => {
