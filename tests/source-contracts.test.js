@@ -737,36 +737,39 @@ test('G-BEST homepage keeps authored defaults available when a tenant CMS sectio
   assert.match(defaults, /export const HOMEPAGE_DEFAULTS/);
 });
 
-test('G-BEST homepage property search filters the published inventory by location, type and price', async () => {
+test('G-BEST flagship property search filters the published inventory by location, type, price and bedrooms', async () => {
   const home = await source('app/page.js');
-  assert.match(home, /className="gb-home-search"/);
+  assert.match(home, /gbest-search-fields/);
   assert.match(home, /priceRange==='under50'/);
   assert.match(home, /priceRange==='50to150'/);
   assert.match(home, /priceRange==='150to500'/);
   assert.match(home, /priceRange==='over500'/);
   assert.match(home, /SetPriceRange\(e\.target\.value\)/);
-  assert.match(home, /POPULAR LOCATIONS/);
+  assert.match(home, /SetBedrooms\(e\.target\.value\)/);
+  assert.match(home, /gbest-popular-locations/);
 });
 
-test('G-BEST homepage hides secondary property rails when no matching published listings exist', async () => {
+test('G-BEST flagship listings render the actual published inventory without duplicate secondary rails', async () => {
   const home = await source('app/page.js');
-  assert.match(home, /affordableProperties\.length>2\|\|landProperties\.length>0\|\|premiumProperties\.length>0/);
-  assert.match(home, /landProperties\.length>0&&renderPropertyRail/);
-  assert.match(home, /premiumProperties\.length>0&&renderPropertyRail/);
+  assert.match(home, /className="gbest-featured-listings"/);
+  assert.match(home, /visibleProperties\.map/);
+  assert.match(home, /className="gbest-category-card"/);
+  assert.doesNotMatch(home, /renderPropertyRail\(/);
 });
 
-test('G-BEST service cards use bundled vector artwork rather than missing image placeholders', async () => {
+test('G-BEST service cards use inline vector icons and the five reference service categories', async () => {
   const home = await source('app/page.js');
-  assert.match(home, /marketing-service-visual/);
-  assert.match(home, /serviceIconPaths/);
+  assert.match(home, /className="gbest-services-grid"/);
+  assert.match(home, /className="gbest-service-icon"/);
+  assert.match(home, /Documentation & Due Diligence/);
   assert.doesNotMatch(home, /gbest-experience-[1-5]\.webp/);
 });
 
-test('G-BEST social spotlight uses company media or a YouTube channel poster, not unrelated default reel footage', async () => {
+test('G-BEST flagship hero uses company video only as an optional story link and omits the unrelated social reel block', async () => {
   const home = await source('app/page.js');
-  assert.match(home, /const DEFAULT_SOCIAL_REELS=\[\]/);
   assert.match(home, /companyVideo\?\.video_url/);
-  assert.match(home, /social-video-poster/);
+  assert.match(home, /gbest-hero-watch/);
+  assert.doesNotMatch(home, /className="social-reels-section"/);
 });
 
 test('G-BEST footer exposes services, properties, company and support navigation groups', async () => {
