@@ -101,6 +101,9 @@ test('tenant fallback rejects arbitrary Vercel and production preview hostnames'
   assert.match(tenants, /gbestluxuryrealty\.vercel\.app/);
   assert.doesNotMatch(tenants, /hostname\.endsWith\('\.vercel\.app'\)/);
   assert.match(tenants, /process\.env\.NODE_ENV!=='production'/);
+  assert.match(tenants, /process\.env\.VERCEL_ENV==='preview'/);
+  assert.match(tenants, /hostname===vercelPreviewHostname/);
+  assert.match(tenants, /\\.vercel\\.app\$/);
   assert.doesNotMatch(tenants, /normalizeHostname\(process\.env\.VERCEL_URL/);
 });
 
