@@ -6870,3 +6870,30 @@ body:has(.gbest-site-root){background:#e9eee7!important}
 @media(prefers-reduced-motion:reduce){
  .gbest-site-root .gbest-ticker-track{animation:none!important;transform:none!important}
 }
+
+
+/* Flagship 3D treatment for THE G-BEST PROPERTY LETTER */
+.footer-community-panel{perspective:1400px}
+.footer-newsletter{position:relative;isolation:isolate;overflow:hidden;min-height:100%;padding:clamp(26px,3.5vw,44px)!important;border:1px solid rgba(220,190,117,.72)!important;border-radius:5px;background:radial-gradient(ellipse at 85% 0%,rgba(216,243,107,.22),transparent 42%),linear-gradient(145deg,#244b35 0%,#10271b 48%,#07130d 100%)!important;color:#fff9e9!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),inset 0 -1px 0 rgba(0,0,0,.5),0 3px 0 #07100b,0 14px 0 -7px rgba(185,151,83,.75),0 28px 55px rgba(0,0,0,.42)!important;transform:translateY(-3px);transition:transform .35s ease,box-shadow .35s ease}
+.footer-newsletter:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.13),transparent 28%,transparent 70%,rgba(216,243,107,.08));}
+.footer-newsletter:after{content:"G-BEST";position:absolute;right:-.04em;bottom:-.23em;z-index:-1;pointer-events:none;color:rgba(237,226,190,.055);font-size:clamp(76px,12vw,150px);font-weight:900;letter-spacing:-.09em;line-height:1}
+.footer-newsletter:hover{transform:translateY(-7px);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 4px 0 #07100b,0 17px 0 -7px rgba(185,151,83,.8),0 36px 64px rgba(0,0,0,.48)!important}
+.footer-newsletter .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#e3ca8e!important;font-size:9px!important;letter-spacing:.2em!important}
+.footer-newsletter .eyebrow:before{content:"";width:22px;height:1px;background:#d8b66d;display:inline-block}
+.footer-newsletter h3{max-width:480px;margin:17px 0 13px!important;color:#fff9e9!important;font-family:Georgia,'Times New Roman',serif;font-size:clamp(29px,3.5vw,43px)!important;font-weight:500;line-height:.99!important;letter-spacing:-.045em}
+.footer-newsletter>p:not(.eyebrow){max-width:440px;color:#c4d0c4!important;font-size:12px!important;line-height:1.7}
+.footer-newsletter form{gap:8px!important;margin-top:22px}
+.footer-newsletter input{height:49px!important;padding:0 15px!important;border:1px solid rgba(236,224,195,.3)!important;background:rgba(255,255,255,.96)!important;color:#13271b!important;font-size:12px!important}
+.footer-newsletter input::placeholder{color:#718075}
+.footer-newsletter button{min-height:49px;padding:0 19px!important;border:1px solid #e7ce91!important;background:linear-gradient(180deg,#ead6a3,#c6a76b)!important;color:#17271b!important;font-size:9px!important;letter-spacing:.1em!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 3px 0 #927447!important;transition:transform .2s ease,box-shadow .2s ease}
+.footer-newsletter button:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 5px 0 #927447!important}
+.footer-newsletter .newsletter-privacy{color:#aab9aa!important;font-size:9px}
+.footer-newsletter .newsletter-status{color:#e6d4a5!important}
+@media(max-width:700px){
+ .footer-newsletter{min-height:0;padding:24px 20px!important;transform:none}
+ .footer-newsletter:hover{transform:none}
+ .footer-newsletter h3{font-size:31px!important;max-width:340px}
+ .footer-newsletter form{flex-direction:column}
+ .footer-newsletter input,.footer-newsletter button{height:47px!important;min-height:47px}
+}
+@media(prefers-reduced-motion:reduce){.footer-newsletter,.footer-newsletter:hover,.footer-newsletter button{transition:none;transform:none}}
