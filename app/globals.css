@@ -7910,3 +7910,46 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-hero-copy h1 .gbest-hero-rotating-phrase{min-height:1.2em!important}
  .gbest-site-root .gbest-hero-description{max-width:300px!important;font-size:10px!important;line-height:1.45!important;margin-bottom:14px!important}
 }
+
+
+/* Inspection form and date picker — stronger contrast, raised calendar tiles */
+.gbest-site-root .formbox{color:#f8f5e9!important}
+.gbest-site-root .formbox form>label,
+.gbest-site-root .formbox form .two>label{color:#f4edda!important;font-weight:700!important;font-size:10px!important;letter-spacing:.035em!important}
+.gbest-site-root .formbox .field-hint,
+.gbest-site-root .formbox .fine,
+.gbest-site-root .inspection-appointment-heading small,
+.gbest-site-root .inspection-card-heading>div>p:last-child{color:#d0ddcf!important;opacity:1!important}
+.gbest-site-root .formbox input:not([type=checkbox]),
+.gbest-site-root .formbox select,
+.gbest-site-root .formbox textarea{background:#fbfaf5!important;color:#183626!important;border:1px solid #d4c9a9!important;box-shadow:inset 0 1px 2px rgba(19,47,30,.08),0 3px 0 rgba(205,188,143,.28)!important;font-size:12px!important;font-weight:600!important}
+.gbest-site-root .formbox input::placeholder,
+.gbest-site-root .formbox textarea::placeholder{color:#68776b!important;opacity:1!important;font-weight:400!important}
+.gbest-site-root .formbox input[readonly]{background:#e9eee7!important;color:#294a36!important}
+.gbest-site-root .formbox select:disabled{color:#68776b!important;opacity:1!important}
+.gbest-site-root .formbox .consent{color:#e7ecdf!important;line-height:1.5!important;font-size:10px!important}
+.gbest-site-root .inspection-registration-gate p,
+.gbest-site-root .inspection-login-note,
+.gbest-site-root .inspection-fee-strip small{color:#d0ddcf!important;opacity:1!important}
+.gbest-site-root .inspection-login-link{color:#f2e5bd!important}
+.gbest-site-root .gb-booking-calendar{padding:13px!important;border-radius:14px!important;border:1px solid #d9d0b8!important;background:linear-gradient(145deg,#fffef9,#e9eee6)!important;box-shadow:0 8px 18px rgba(0,0,0,.18),inset 0 1px 0 #fff!important}
+.gbest-site-root .gb-booking-calendar-head{display:grid!important;grid-template-columns:34px 1fr 34px!important;align-items:center!important;gap:8px!important;margin-bottom:12px!important}
+.gbest-site-root .gb-booking-calendar-head strong{color:#183a28!important;font-size:13px!important;font-weight:800!important;text-align:center!important}
+.gbest-site-root .gb-booking-calendar-head button{width:32px!important;height:32px!important;border-radius:10px!important;border:1px solid #c8d1c5!important;background:linear-gradient(180deg,#fff,#e6ece4)!important;color:#183a28!important;font-size:19px!important;box-shadow:0 3px 0 #c4cebf,0 5px 9px rgba(15,45,27,.12)!important}
+.gbest-site-root .gb-booking-calendar-head button:active{transform:translateY(2px)!important;box-shadow:0 1px 0 #c4cebf!important}
+.gbest-site-root .gb-booking-calendar-grid{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:6px!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-weekday{color:#536b59!important;font-size:9px!important;font-weight:900!important;text-align:center!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-day{min-width:0!important;aspect-ratio:1!important;border-radius:9px!important;border:1px solid #d5ddcf!important;background:linear-gradient(180deg,#fff,#edf2ea)!important;color:#244532!important;font-size:11px!important;font-weight:800!important;box-shadow:0 3px 0 #d1dacb,0 5px 8px rgba(20,49,31,.09)!important;transition:transform .15s,box-shadow .15s,background .15s!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-day:not(:disabled):hover{transform:translateY(-2px)!important;box-shadow:0 5px 0 #c5d1c1,0 8px 12px rgba(20,49,31,.13)!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-day.active{background:linear-gradient(145deg,#e7d39a,#c9ab68)!important;border-color:#b3934e!important;color:#173522!important;box-shadow:0 3px 0 #987c45,0 6px 12px rgba(16,43,25,.2)!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-day.today:not(.active){border-color:#b99c5d!important;color:#173522!important;outline:1px solid rgba(185,156,93,.25)!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-day:disabled{background:#e5e9e2!important;border-color:#e0e4dc!important;color:#9aa59a!important;box-shadow:none!important;opacity:1!important;text-decoration:none!important}
+.gbest-site-root .gb-booking-calendar-grid .gb-booking-blank{aspect-ratio:1!important}
+.gbest-site-root .gb-booking-calendar .gb-booking-note{display:block!important;margin-top:10px!important;color:#4e6252!important;font-size:9px!important;line-height:1.45!important;opacity:1!important}
+.gbest-site-root .formbox .submit{min-height:44px!important;background:linear-gradient(105deg,#e8d49e,#c8a96a)!important;color:#183321!important;font-weight:900!important;box-shadow:0 4px 0 #8e7748,0 8px 15px rgba(0,0,0,.18)!important}
+.gbest-site-root .formbox .submit:disabled{background:linear-gradient(105deg,#d8d3c1,#bcb8a9)!important;color:#4f5c4f!important;box-shadow:0 3px 0 #8b887a!important;opacity:1!important}
+@media(max-width:760px){
+ .gbest-site-root .gb-booking-calendar{padding:11px!important}
+ .gbest-site-root .gb-booking-calendar-grid{gap:5px!important}
+ .gbest-site-root .gb-booking-calendar-grid .gb-booking-day{border-radius:8px!important;font-size:10px!important}
+}
