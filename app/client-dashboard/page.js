@@ -8,11 +8,12 @@ function TabIcon({name}){const paths={home:<><path d="m3 10 9-7 9 7"/><path d="M
 export default function ClientDashboard(){
  const [client,setClient]=useState(null),[photoBusy,setPhotoBusy]=useState(false),[photoError,setPhotoError]=useState(''),[requests,setRequests]=useState([]),[chat,setChat]=useState(null),[messages,setMessages]=useState([]),[staff,setStaff]=useState([]),[message,setMessage]=useState(''),[busy,setBusy]=useState(true),[sending,setSending]=useState(false),[error,setError]=useState(''),[inspectionError,setInspectionError]=useState(''),[chatError,setChatError]=useState(''),[notice,setNotice]=useState(''),[tab,setTab]=useState('home');
  async function get(url){const r=await fetch(url,{cache:'no-store'});const d=await r.json();if(!r.ok)throw new Error(d.error||'Could not load this information.');return d;}
+ useEffect(()=>{const params=new URLSearchParams(window.location.search),property=params.get('property');if(!property)return;const name=params.get('name')||'G-BEST property',url=params.get('url')||window.location.origin+'/?property='+encodeURIComponent(property)+'#properties';setTab('messages');setMessage('Hello G-BEST team, I would like to know more about '+name+' (Property ID: '+property+').\n\nPlease share more details and let me know the next steps.\n\nView this property: '+url);},[]);
  async function load(){
   setBusy(true);setError('');
   try{
    const s=await get('/api/client-auth/session');
-   if(!s.authenticated){window.location.href='/client-login?next=%2Fclient-dashboard';return;}
+   if(!s.authenticated){window.location.href='/client-login?next='+encodeURIComponent(window.location.pathname+window.location.search);return;}
    setClient(s.client);
    const [i,c]=await Promise.allSettled([get('/api/client-inspections'),get('/api/client-chat')]);
    if(i.status==='fulfilled'){setRequests(i.value.requests||[]);setInspectionError('')}else setInspectionError(i.reason?.message||'Inspection history is temporarily unavailable.');
