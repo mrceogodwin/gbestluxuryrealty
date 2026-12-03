@@ -7780,3 +7780,28 @@ body:has(.gbest-site-root){background:#e9eee7!important}
   }
   .gbest-site-root #properties .property-card-actions>.price b{font-size:13px!important}
 }
+
+
+/* Keep the price anchored to the far-right edge of each property action row. */
+.gbest-site-root #properties .property-card-actions>.price{
+  grid-column:4!important;
+  justify-self:stretch!important;
+  width:100%!important;
+  margin-left:auto!important;
+  padding-left:4px!important;
+  box-sizing:border-box!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+  text-align:right!important;
+}
+.gbest-site-root #properties .property-card-actions>.price b{
+  width:100%!important;
+  text-align:right!important;
+  font-size:clamp(17px,1.8vw,23px)!important;
+}
+@media(max-width:680px){
+  .gbest-site-root #properties .property-card-actions>.price b{
+    font-size:clamp(14px,4vw,19px)!important;
+  }
+}
