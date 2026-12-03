@@ -7324,3 +7324,39 @@ body:has(.gbest-site-root){background:#e9eee7!important}
   width:27px!important;height:30px!important;min-width:27px!important;
  }
 }
+
+
+/* Correct header order: inspection action first, hamburger immediately after it. */
+.gbest-site-root .gbest-inspection-action .navbtn{order:0!important}
+.gbest-site-root .gbest-inspection-action .gbest-header-menu-wrap{order:1!important}
+@media(max-width:760px){
+ .gbest-site-root .gbest-contact-row{flex-wrap:nowrap!important;overflow:visible!important}
+ .gbest-site-root .gbest-header-cta-group{
+  display:flex!important;flex:0 0 auto!important;flex-wrap:nowrap!important;
+  align-items:center!important;gap:4px!important;white-space:nowrap!important;
+ }
+ .gbest-site-root .gbest-header-cta-group>.nav-register{
+  flex:0 1 auto!important;min-width:0!important;min-height:27px!important;height:27px!important;
+  padding:0 5px!important;font-size:6px!important;letter-spacing:-.045em!important;
+ }
+ .gbest-site-root .gbest-inspection-action{display:inline-flex!important;flex:0 0 auto!important;flex-wrap:nowrap!important;gap:2px!important}
+ .gbest-site-root .gbest-inspection-action>.navbtn{
+  flex:0 0 auto!important;min-height:27px!important;height:27px!important;
+  padding:0 6px!important;font-size:6.2px!important;letter-spacing:-.045em!important;
+ }
+ .gbest-site-root .gbest-inspection-action .gbest-header-menu-toggle{
+  width:24px!important;height:27px!important;min-width:24px!important;padding:0!important;
+ }
+ .gbest-site-root .gbest-inspection-action .gbest-header-menu-toggle span{width:16px!important;height:1.5px!important}
+}
+@media(max-width:380px){
+ .gbest-site-root .gbest-contact-row{padding-left:6px!important;padding-right:6px!important;gap:3px!important}
+ .gbest-site-root .gbest-contact-row .gbest-brand-lockup{gap:3px!important}
+ .gbest-site-root .gbest-contact-row .gbest-lockup-mark{width:21px!important;height:24px!important;flex-basis:21px!important}
+ .gbest-site-root .gbest-contact-row .gbest-lockup-type b{font-size:14px!important}
+ .gbest-site-root .gbest-contact-row .gbest-lockup-type small{font-size:4.5px!important}
+ .gbest-site-root .gbest-header-cta-group{gap:3px!important}
+ .gbest-site-root .gbest-header-cta-group>.nav-register{padding:0 4px!important;font-size:5.5px!important}
+ .gbest-site-root .gbest-inspection-action>.navbtn{padding:0 5px!important;font-size:5.7px!important}
+ .gbest-site-root .gbest-inspection-action .gbest-header-menu-toggle{width:22px!important;min-width:22px!important}
+}
