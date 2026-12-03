@@ -7805,3 +7805,11 @@ body:has(.gbest-site-root){background:#e9eee7!important}
     font-size:clamp(14px,4vw,19px)!important;
   }
 }
+
+
+/* Stable typewriter treatment for the homepage hero headline */
+.gbest-site-root .gbest-hero-copy h1 .gbest-hero-rotating-phrase{display:inline-block;min-height:1.16em;white-space:nowrap;max-width:100%;font-style:italic;vertical-align:baseline}
+.gbest-site-root .gbest-hero-typing-caret{display:inline-block;margin-left:2px;font-style:normal;font-weight:300;animation:gbestHeroCaretBlink .9s steps(2,start) infinite}
+@keyframes gbestHeroCaretBlink{to{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.gbest-site-root .gbest-hero-typing-caret{animation:none;visibility:hidden}}
+@media(max-width:680px){.gbest-site-root .gbest-hero-copy h1 .gbest-hero-rotating-phrase{font-size:.88em;letter-spacing:-.035em}}
