@@ -6293,3 +6293,45 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:17px!important}
  .gbest-site-root .gbest-footer-bottom{flex-direction:column!important;text-align:center!important}
 }
+
+
+/* G-BEST homepage refinement — restrained editorial layout */
+.gbest-site-root{width:min(100%,1480px)!important;max-width:1480px!important;margin:0 auto!important;overflow:clip!important}
+.gbest-site-root *{box-sizing:border-box}
+.gbest-site-root .gbest-contact-row,.gbest-site-root .gbest-main-nav{padding-left:clamp(20px,4vw,64px)!important;padding-right:clamp(20px,4vw,64px)!important}
+.gbest-site-root .gbest-flagship-hero{height:clamp(480px,43vw,650px)!important;min-height:480px!important;max-height:650px!important}
+.gbest-site-root .gbest-hero-copy{max-width:610px!important;padding-left:clamp(28px,5vw,76px)!important}
+.gbest-site-root .gbest-hero-copy h1{font-size:clamp(48px,5.1vw,76px)!important;line-height:.98!important;letter-spacing:-.045em!important}
+.gbest-site-root .gbest-search-wrap{max-width:1320px!important;margin-left:auto!important;margin-right:auto!important;padding-left:24px!important;padding-right:24px!important}
+.gbest-site-root .gbest-search-panel{border-radius:10px!important;box-shadow:0 16px 38px rgba(0,0,0,.13)!important}
+.gbest-site-root .gbest-trust-strip,.gbest-site-root .gbest-categories-section,.gbest-site-root .gbest-inspection-steps{display:none!important}
+.gbest-site-root .gbest-featured-listings,.gbest-site-root .gbest-services-section,.gbest-site-root .gbest-market-insights{padding-left:clamp(24px,5vw,72px)!important;padding-right:clamp(24px,5vw,72px)!important}
+.gbest-site-root .gbest-featured-heading,.gbest-site-root .gbest-market-insights-heading,.gbest-site-root .gbest-services-heading{max-width:1280px!important;margin-left:auto!important;margin-right:auto!important}
+.gbest-site-root #properties-grid{max-width:1280px!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:18px!important}
+.gbest-site-root #properties .photo-wrap{height:230px!important}
+.gbest-site-root .gbest-services-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;max-width:1280px!important;gap:14px!important}
+.gbest-site-root .gbest-service-card{min-height:150px!important;padding:20px!important;border-radius:5px!important}
+.gbest-site-root .gbest-market-insights-grid{max-width:1280px!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+.gbest-site-root .gbest-insight-media{height:180px!important}
+.gbest-site-root .footer-community-panel,.gbest-site-root .gbest-footer-standard{max-width:1280px!important}
+.gbest-site-root .gbest-main-footer{padding-left:clamp(24px,5vw,72px)!important;padding-right:clamp(24px,5vw,72px)!important}
+@media(min-width:1600px){.gbest-site-root{margin-top:18px!important;margin-bottom:18px!important;border-radius:10px!important;box-shadow:0 18px 70px rgba(0,0,0,.13)!important}}
+@media(max-width:760px){
+ .gbest-site-root{width:100%!important;max-width:100%!important;margin:0!important;border-radius:0!important}
+ .gbest-site-root .gbest-contact-row,.gbest-site-root .gbest-main-nav{padding-left:15px!important;padding-right:15px!important}
+ .gbest-site-root .gbest-flagship-hero{height:440px!important;min-height:440px!important;max-height:440px!important}
+ .gbest-site-root .gbest-hero-copy{padding:42px 20px 80px!important}
+ .gbest-site-root .gbest-hero-copy h1{font-size:clamp(42px,11vw,56px)!important;line-height:1!important}
+ .gbest-site-root .gbest-search-wrap{padding:0 12px!important;margin-top:-20px!important}
+ .gbest-site-root .gbest-search-panel{padding:13px!important}
+ .gbest-site-root .gbest-featured-listings,.gbest-site-root .gbest-services-section,.gbest-site-root .gbest-market-insights{padding:30px 15px!important}
+ .gbest-site-root .gbest-featured-heading h2{font-size:27px!important;line-height:1.08!important}
+ .gbest-site-root #properties-grid{grid-template-columns:1fr!important;gap:14px!important}
+ .gbest-site-root #properties .photo-wrap{height:220px!important}
+ .gbest-site-root .gbest-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+ .gbest-site-root .gbest-service-card{min-height:145px!important;padding:13px!important}
+ .gbest-site-root .gbest-market-insights-grid{grid-template-columns:1fr!important;gap:12px!important}
+ .gbest-site-root .gbest-insight-media{height:190px!important}
+ .gbest-site-root .footer-community-panel{padding:22px 15px!important}
+ .gbest-site-root .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
