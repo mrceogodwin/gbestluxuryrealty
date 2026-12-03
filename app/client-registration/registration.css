@@ -575,3 +575,60 @@
 @media(prefers-reduced-motion:reduce){
   .registration-hero-aside,.registration-primary{transition:none}
 }
+
+
+/* Header actions: compact single-line boxed CTA pinned to the right */
+.registration-mainbar{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.registration-header-actions{display:flex;flex:0 0 auto;align-items:center;justify-content:flex-end;gap:16px;margin-left:auto;white-space:nowrap}
+.registration-header-actions>a{white-space:nowrap}
+.registration-header-actions .registration-header-cta{min-height:34px;padding:0 11px;gap:9px;border:1px solid rgba(201,173,112,.72);border-radius:2px;background:rgba(201,173,112,.08);font-size:7px;letter-spacing:.09em}
+.registration-header-actions .registration-header-cta span{font-size:11px}
+.registration-header-actions>a:first-child{font-size:7px;letter-spacing:.09em}
+/* Registration footer now mirrors the homepage's dark legal footer and five link groups */
+.registration-footer.gbest-registration-footer{max-width:1320px;width:100%;margin:34px auto 0;padding:clamp(28px,4vw,48px) 0 22px;border-top:0;background:#050706;color:#f7f3e8}
+.registration-footer-standard{display:grid;grid-template-columns:minmax(150px,210px) minmax(0,1fr);align-items:center;gap:24px clamp(28px,4vw,58px)}
+.registration-footer-standard .registration-footer-logo{display:flex;align-items:center;gap:11px;min-width:0;color:#f7f3e8;text-decoration:none}
+.registration-footer-standard .registration-footer-logo>svg{width:42px;height:38px;flex:0 0 42px;color:#d8f36b}
+.registration-footer-standard .registration-footer-logo>img{display:block;width:100%;max-width:190px;max-height:76px;object-fit:contain;object-position:left center}
+.registration-footer-standard .registration-footer-logo>span{display:grid;gap:5px}
+.registration-footer-standard .registration-footer-logo b{color:#fff9e9;font-size:15px;letter-spacing:.08em}
+.registration-footer-standard .registration-footer-logo small{color:#d8f36b;font-size:7px;font-weight:800;letter-spacing:.18em}
+.registration-footer-link-groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 18px}
+.registration-footer-link-groups>div{display:grid;align-content:start;gap:9px;min-width:0}
+.registration-footer-link-groups h3{margin:0 0 3px;color:#d8f36b;font:800 8px/1.3 'DM Sans',Arial,sans-serif;letter-spacing:.12em}
+.registration-footer-link-groups a{color:#cbd5ca;text-decoration:none;font:500 10px/1.4 'DM Sans',Arial,sans-serif}
+.registration-footer-link-groups a:hover{color:#d8f36b}
+.registration-footer-standard .registration-footer-bottom{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;width:100%;margin-top:4px;padding:18px 0 0;border-top:1px solid rgba(223,236,218,.16)}
+.registration-footer-standard .registration-footer-bottom span{color:#9eaea0;font:500 8px/1.6 'DM Sans',Arial,sans-serif;letter-spacing:.025em}
+@media(max-width:900px){
+ .registration-footer-link-groups{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}
+}
+@media(max-width:760px){
+ .registration-mainbar{min-height:64px;gap:10px}
+ .registration-header-actions{gap:8px}
+ .registration-header-actions>a:first-child{font-size:6px;letter-spacing:.04em}
+ .registration-header-actions .registration-header-cta{min-height:31px;padding:0 8px;gap:5px;font-size:6px;letter-spacing:.035em}
+ .registration-header-actions .registration-header-cta span{font-size:10px}
+ .registration-site-brand{gap:7px}
+ .registration-site-brand>svg{width:34px;height:32px;flex-basis:34px}
+ .registration-site-brand>img{max-width:105px;max-height:38px}
+ .registration-site-brand b{font-size:11px;letter-spacing:.035em}
+ .registration-site-brand small{font-size:6px;letter-spacing:.12em}
+ .registration-footer.gbest-registration-footer{margin-top:28px;padding:28px 18px 20px}
+ .registration-footer-standard{grid-template-columns:1fr;gap:18px;text-align:center}
+ .registration-footer-standard .registration-footer-logo{justify-content:center}
+ .registration-footer-standard .registration-footer-logo>svg{width:38px;height:35px;flex-basis:38px}
+ .registration-footer-standard .registration-footer-logo>img{max-width:190px;max-height:74px;object-position:center}
+ .registration-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;text-align:left}
+ .registration-footer-link-groups>div{gap:8px}
+ .registration-footer-link-groups h3{font-size:7px}
+ .registration-footer-link-groups a{font-size:9px}
+ .registration-footer-standard .registration-footer-bottom{justify-content:center;text-align:center;flex-direction:column;align-items:center;gap:7px;margin-top:0;padding-top:15px}
+}
+@media(max-width:370px){
+ .registration-header-actions{gap:6px}
+ .registration-header-actions>a:first-child{font-size:5.5px}
+ .registration-header-actions .registration-header-cta{padding:0 6px;font-size:5.5px}
+ .registration-site-brand b{font-size:10px}
+ .registration-site-brand small{font-size:5.5px}
+}
