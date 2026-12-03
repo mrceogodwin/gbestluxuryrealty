@@ -29,22 +29,34 @@ export default function ClientRegistrationPage(){
  async function submit(e){e.preventDefault();setBusy(true);setError('');try{const form=new FormData(e.currentTarget);const r=await fetch('/api/client-registrations',{method:'POST',body:form});const d=await r.json();if(!r.ok)throw new Error(d.error||'Submission failed');const paid=d.registration?.payment_status!=='not_required';setPaidRegistration(paid);setResult((d.message||'Registration received.')+' Reference: '+d.registration.id+'.');setStep(3);window.scrollTo({top:0,behavior:'smooth'})}catch(err){setError(err.message)}finally{setBusy(false)}}
  if(checkingSession)return <main className="client-registration-shell"><div className="registration-confirmation"><p className="registration-eyebrow">SECURE CLIENT ACCESS</p><h2>Checking your account…</h2><p>We’re checking whether you already have an active client session.</p></div></main>;
  return <main className="client-registration-shell">
-  <header className="registration-site-header">
-   <div className="registration-utility"><span>PRIVATE CLIENT SERVICES <i>·</i> NIGERIA</span><div><a href={'tel:'+phone}>{callLabel}</a>{brand.whatsappNumber&&<a href={'https://wa.me/'+String(brand.whatsappNumber).replace(/\D/g,'')} target="_blank" rel="noopener noreferrer">WHATSAPP</a>}</div></div>
-   <div className="registration-mainbar">
-    <a className="registration-site-brand" href="/" aria-label={companyName+" home"}>
-     {brand.logoUrl?<img src={brand.logoUrl} alt={brand.logoAlt||companyName+" logo"}/>:<svg viewBox="0 0 72 64" aria-hidden="true"><path d="M5 58V25l13-8v41M23 58V8l14-7v57M42 58V30l12-9v37M2 58h66" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="square" strokeLinejoin="miter"/></svg>}
-     <span><b>{brand.registrationBrandTitle||companyName}</b><small>{brand.registrationBrandSubtitle||brand.tagline||"LUXURY REALTY"}</small></span>
+  <div className="registration-homepage-header">
+   <div className="gbest-contact-row">
+    <a className="gbest-brand-lockup" href="/" aria-label={companyName+" home"}>
+     {brand.logoUrl?<img className="gbest-brand-logo-image" src={brand.logoUrl} alt={brand.logoAlt||companyName+" logo"}/>:<svg className="gbest-lockup-mark" viewBox="0 0 72 64" aria-hidden="true"><path d="M5 58V25l13-8v41M23 58V8l14-7v57M42 58V30l12-9v37M2 58h66" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="square" strokeLinejoin="miter"/></svg>}
+     <span className="gbest-lockup-type"><b>G-BEST</b><small>LUXURY REALTY</small></span>
     </a>
-    <div className="registration-header-actions"><a href="/client-login">CLIENT LOGIN</a><a className="registration-header-cta" href="/#properties">EXPLORE PROPERTIES <span>↗</span></a></div>
+    <span className="gbest-company-promise">Nigeria’s Trusted Property, Land & Investment Company</span>
+    <div className="gbest-header-cta-group">
+     <a className="nav-register" href="/client-login">CLIENT LOGIN</a>
+     <a className="navbtn" href="/#properties">EXPLORE PROPERTIES ↗</a>
+    </div>
+    <div className="gbest-contact-links">
+     {phone&&<a href={'tel:'+phone}>{callLabel}</a>}
+     {brand.whatsappNumber&&<a href={'https://wa.me/'+String(brand.whatsappNumber).replace(/\\D/g,'')} target="_blank" rel="noopener noreferrer">WhatsApp</a>}
+     <span>⌖ Nigeria</span>
+    </div>
    </div>
-   <div className="registration-ticker" aria-label="G-BEST property updates" style={{display:homepageContent.header_ticker?.visible===false?'none':undefined}}>
-    <span className="registration-ticker-label">G-BEST <i>／</i> PROPERTY NOTES</span>
-    <div className="registration-ticker-window"><div className="registration-ticker-track">{[...(homepageContent.header_ticker?.cards||[{title:'VERIFIED PROPERTY OPPORTUNITIES'},{title:'PHYSICAL INSPECTIONS ACROSS NIGERIA'},{title:'PRIVATE CLIENT SERVICE'},{title:'BUY · SELL · INVEST WITH CONFIDENCE'}]),...(homepageContent.header_ticker?.cards||[{title:'VERIFIED PROPERTY OPPORTUNITIES'},{title:'PHYSICAL INSPECTIONS ACROSS NIGERIA'},{title:'PRIVATE CLIENT SERVICE'},{title:'BUY · SELL · INVEST WITH CONFIDENCE'}])].map((item,index)=><span key={index}><i>◆</i>{item.title}</span>)}</div></div>
-    <span className="registration-ticker-region">NIGERIA <i>·</i> 01</span>
+   <div className="gbest-header-ticker" aria-label="G-BEST updates" style={{display:homepageContent.header_ticker?.visible===false?'none':undefined}}>
+    <span className="gbest-ticker-label">G-BEST <i>／</i> PROPERTY NOTES</span>
+    <div className="gbest-ticker-window"><div className="gbest-ticker-track">{[...(homepageContent.header_ticker?.cards||[{title:'VERIFIED PROPERTY OPPORTUNITIES'},{title:'PHYSICAL INSPECTIONS ACROSS NIGERIA'},{title:'PRIVATE CLIENT SERVICE'},{title:'BUY · SELL · INVEST WITH CONFIDENCE'}]),...(homepageContent.header_ticker?.cards||[{title:'VERIFIED PROPERTY OPPORTUNITIES'},{title:'PHYSICAL INSPECTIONS ACROSS NIGERIA'},{title:'PRIVATE CLIENT SERVICE'},{title:'BUY · SELL · INVEST WITH CONFIDENCE'}])].map((item,index)=><span className="gbest-ticker-item" key={index}><i aria-hidden="true">◆</i>{item.title}</span>)}</div></div>
+    <span className="gbest-ticker-region">NIGERIA <i>·</i> 01</span>
    </div>
-   <nav className="registration-site-nav" aria-label="Main navigation"><a href="/">HOME</a><a href="/#properties">PROPERTIES</a><a href="/#categories">LAND & PLOTS</a><a href="/#services">SERVICES</a><a href="/contact">CONTACT</a><span>PRIVATE CLIENT REGISTRATION</span></nav>
-  </header>
+   <nav className="gbest-main-nav" aria-label="Main navigation">
+    <div className="gbest-main-nav-links"><a href="/">Home</a><a href="/#properties">Properties⌄</a><a href="/#categories">Land & Plots⌄</a><a href="/#properties">Why G-BEST</a><a href="/#services">Services⌄</a><a href="/contact">Contact</a><a className="is-active" href="/client-registration">Private Client</a></div>
+    <div className="gbest-main-nav-actions"><a className="gbest-nav-search" href="#client-registration-form" aria-label="Go to client registration form">⌕</a></div>
+   </nav>
+  </div>
+>
   <header className="registration-header">
    <div className="registration-hero-copy">
     <p className="registration-eyebrow">{brand.registrationEyebrow||'A MORE CONSIDERED PROPERTY JOURNEY'}</p>
