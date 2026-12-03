@@ -7568,3 +7568,67 @@ body:has(.gbest-site-root){background:#e9eee7!important}
   .gbest-site-root .gbest-property-film-heading>div:first-child>span{max-width:205px!important}
   .gbest-site-root .gbest-property-film-controls{padding-top:12px!important}
 }
+
+
+/* Property grid: keep all actions and the asking price on one clear baseline. */
+.gbest-site-root #properties .property-card-actions{
+ display:grid!important;
+ grid-template-columns:max-content max-content max-content minmax(0,1fr)!important;
+ align-items:center!important;
+ gap:7px!important;
+ width:100%!important;
+ margin-top:12px!important;
+}
+.gbest-site-root #properties .property-card-actions .copy-property-id,
+.gbest-site-root #properties .property-card-actions .view-property-button,
+.gbest-site-root #properties .property-card-actions .property-booking-cta{
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ min-width:52px!important;
+ min-height:34px!important;
+ height:34px!important;
+ margin:0!important;
+ padding:0 9px!important;
+ border-radius:7px!important;
+ font-size:8px!important;
+ font-weight:900!important;
+ letter-spacing:.035em!important;
+ white-space:nowrap!important;
+}
+.gbest-site-root #properties .property-card-actions .copy-property-id{
+ border:1px solid rgba(23,59,43,.35)!important;
+ background:#f8f6ee!important;
+ color:#173b2b!important;
+}
+.gbest-site-root #properties .property-card-actions .price{
+ display:flex!important;
+ align-items:center!important;
+ justify-content:flex-end!important;
+ min-width:0!important;
+ margin:0!important;
+ padding:0 1px 0 5px!important;
+ text-align:right!important;
+ color:#173b2b!important;
+}
+.gbest-site-root #properties .property-card-actions .price b{
+ display:block!important;
+ max-width:100%!important;
+ color:#173b2b!important;
+ font-size:clamp(14px,1.55vw,21px)!important;
+ font-weight:900!important;
+ line-height:1.05!important;
+ letter-spacing:-.035em!important;
+ overflow-wrap:anywhere!important;
+ text-align:right!important;
+}
+@media(max-width:680px){
+ .gbest-site-root #properties .property-card-actions{gap:5px!important;margin-top:10px!important}
+ .gbest-site-root #properties .property-card-actions .copy-property-id,
+ .gbest-site-root #properties .property-card-actions .view-property-button,
+ .gbest-site-root #properties .property-card-actions .property-booking-cta{
+  min-width:0!important;min-height:31px!important;height:31px!important;padding:0 7px!important;font-size:7px!important;
+ }
+ .gbest-site-root #properties .property-card-actions .price{padding-left:2px!important}
+ .gbest-site-root #properties .property-card-actions .price b{font-size:clamp(12px,3.1vw,17px)!important;letter-spacing:-.045em!important}
+}
