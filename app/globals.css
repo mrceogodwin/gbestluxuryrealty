@@ -6460,3 +6460,64 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-main-nav-actions .nav-register,
  .gbest-site-root .gbest-main-nav-actions .navbtn{padding:0 8px!important;font-size:7px!important}
 }
+
+
+/* Header CTAs belong beside the brand in the upper logo row */
+.gbest-site-root .gbest-contact-row{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:clamp(10px,2vw,28px)!important;
+}
+.gbest-site-root .gbest-company-promise{flex:1 1 auto!important}
+.gbest-site-root .gbest-header-cta-group{
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  flex:0 0 auto!important;gap:9px!important;white-space:nowrap!important;
+}
+.gbest-site-root .gbest-header-cta-group a{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:36px!important;padding:0 14px!important;border:1px solid #e8c66f!important;
+  border-radius:4px!important;font:800 9px/1 'DM Mono',monospace!important;
+  letter-spacing:.035em!important;white-space:nowrap!important;
+}
+.gbest-site-root .gbest-header-cta-group .nav-register{
+  background:transparent!important;color:#f6f2e6!important;
+}
+.gbest-site-root .gbest-header-cta-group .navbtn{
+  background:#e8c66f!important;color:#173b2b!important;
+}
+@media(max-width:760px){
+  .gbest-site-root .gbest-contact-row{
+    min-height:58px!important;height:auto!important;padding:7px 10px!important;
+    display:flex!important;flex-direction:row!important;align-items:center!important;
+    justify-content:space-between!important;gap:7px!important;overflow:visible!important;
+  }
+  .gbest-site-root .gbest-contact-row .gbest-brand-lockup{
+    flex:0 1 auto!important;min-width:0!important;gap:5px!important;
+  }
+  .gbest-site-root .gbest-contact-row .gbest-lockup-mark{
+    width:28px!important;height:29px!important;flex:0 0 28px!important;
+  }
+  .gbest-site-root .gbest-contact-row .gbest-brand-logo-image{
+    width:88px!important;height:31px!important;max-width:88px!important;
+  }
+  .gbest-site-root .gbest-contact-row .gbest-lockup-type b{font-size:17px!important}
+  .gbest-site-root .gbest-contact-row .gbest-lockup-type small{font-size:6px!important;letter-spacing:.1em!important}
+  .gbest-site-root .gbest-company-promise,
+  .gbest-site-root .gbest-contact-links{display:none!important}
+  .gbest-site-root .gbest-header-cta-group{
+    flex:0 1 auto!important;min-width:0!important;gap:5px!important;margin-left:auto!important;
+  }
+  .gbest-site-root .gbest-header-cta-group a{
+    min-height:31px!important;height:31px!important;padding:0 7px!important;
+    font-size:7px!important;letter-spacing:-.025em!important;
+  }
+  .gbest-site-root .gbest-main-nav{min-height:43px!important;height:auto!important}
+  .gbest-site-root .gbest-main-nav-actions .gbest-nav-search{width:28px!important;height:28px!important}
+}
+@media(max-width:380px){
+  .gbest-site-root .gbest-contact-row{padding-left:7px!important;padding-right:7px!important;gap:4px!important}
+  .gbest-site-root .gbest-contact-row .gbest-lockup-mark{width:24px!important;height:26px!important;flex-basis:24px!important}
+  .gbest-site-root .gbest-contact-row .gbest-lockup-type b{font-size:15px!important}
+  .gbest-site-root .gbest-contact-row .gbest-lockup-type small{font-size:5px!important}
+  .gbest-site-root .gbest-header-cta-group{gap:4px!important}
+  .gbest-site-root .gbest-header-cta-group a{padding:0 5px!important;font-size:6px!important}
+}
