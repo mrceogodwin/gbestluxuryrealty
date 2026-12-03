@@ -8085,3 +8085,9 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-property-film-meta>strong{margin-top:4px!important;font-size:13px!important}
  .gbest-site-root .gbest-property-film-pagination{margin-top:11px!important}
 }
+
+
+/* Keep the homepage inspection area to one focused booking panel. */
+.gbest-site-root .section.booking#inspection{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:0;padding-top:clamp(28px,4vw,54px);padding-bottom:clamp(34px,5vw,64px)}
+.gbest-site-root .section.booking#inspection>.formbox{width:min(100%,900px);max-width:900px;margin:0 auto}
+@media(max-width:760px){.gbest-site-root .section.booking#inspection{padding-top:24px;padding-bottom:32px}.gbest-site-root .section.booking#inspection>.formbox{width:100%}}
