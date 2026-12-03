@@ -73,20 +73,20 @@ export default function ClientRegistrationPage(){
    </div>
    {error&&<p role="alert" className="registration-error">{error}</p>}
   </form>}
-  <footer className="registration-footer gbest-registration-footer">
-   <div className="registration-footer-standard">
-    <a className="registration-footer-logo" href="/" aria-label={companyName+" home"}>
-     {brand.logoUrl?<img src={brand.logoUrl} alt={brand.logoAlt||companyName+" logo"}/>:<svg viewBox="0 0 72 64" aria-hidden="true"><path d="M5 58V25l13-8v41M23 58V8l14-7v57M42 58V30l12-9v37M2 58h66" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="square" strokeLinejoin="miter"/></svg>}
-     <span><b>{brand.footerBrandTitle||"G-BEST"}</b><small>{brand.footerBrandSubtitle||"LUXURY REALTY"}</small></span>
+  <footer className="gbest-main-footer registration-homepage-footer">
+   <div className="gbest-footer-standard">
+    <a className="gbest-footer-logo gbest-footer-brand-lockup" href="/" aria-label={companyName+" home"}>
+     {brand.logoUrl?<img className="gbest-footer-logo-image" src={brand.logoUrl} alt={brand.logoAlt||companyName}/>:<svg className="gbest-lockup-mark" viewBox="0 0 72 64" aria-hidden="true"><path d="M5 58V25l13-8v41M23 58V8l14-7v57M42 58V30l12-9v37M2 58h66" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="square" strokeLinejoin="miter"/></svg>}
+     <span className="gbest-lockup-type"><b>G-BEST</b><small>LUXURY REALTY</small></span>
     </a>
-    <nav className="registration-footer-link-groups" aria-label="Footer navigation">
+    <div className="gbest-footer-link-groups">
      <div><h3>PROPERTIES</h3><a href="/#properties">All Properties</a><a href="/#categories">Homes & Apartments</a><a href="/#categories">Land & Plots</a><a href="/#categories">Luxury Homes</a></div>
      <div><h3>SERVICES</h3><a href="/#services">Property Sales</a><a href="/#services">Property Rentals</a><a href="/contact">Investment Advisory</a><a href="/#inspection">Book an Inspection</a></div>
      <div><h3>COMPANY</h3><a href="/#why">About G-BEST</a><a href="/#why">Why Choose Us</a><a href="/contact">Contact</a></div>
      <div><h3>SUPPORT</h3><a href="/contact">Contact Support</a><a href="/client-registration">Register as a Client</a><a href="/client-login">Client Login</a></div>
      <div><h3>LOCATIONS</h3><a href="/#properties">Benin City</a><a href="/#properties">Lagos</a><a href="/#properties">Abuja</a><a href="/#properties">Port Harcourt</a></div>
-    </nav>
-    <div className="registration-footer-bottom"><span>© {new Date().getFullYear()} {companyName}. All rights reserved.</span><span>{brand.cacRegistrationNumber?"CAC Reg. No. "+brand.cacRegistrationNumber+" · ":""}Privacy Policy · Terms of Use</span><span>Made for the Nigerian Property Journey</span></div>
+    </div>
+    <div className="gbest-footer-bottom"><span>© {new Date().getFullYear()} {companyName}. All rights reserved.</span><span>{brand.cacRegistrationNumber?"CAC Reg. No. "+brand.cacRegistrationNumber+" · ":""}Privacy Policy · Terms of Use</span><span>Made for the Nigerian Property Journey</span></div>
    </div>
   </footer> </main>
 }
