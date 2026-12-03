@@ -30,7 +30,7 @@ export default function ClientRegistrationPage(){
  if(checkingSession)return <main className="client-registration-shell"><div className="registration-confirmation"><p className="registration-eyebrow">SECURE CLIENT ACCESS</p><h2>Checking your account…</h2><p>We’re checking whether you already have an active client session.</p></div></main>;
  return <main className="client-registration-shell">
   <header className="registration-site-header">
-   <div className="registration-utility"><span>PRIVATE CLIENT SERVICES <i>·</i> NIGERIA</span><div><a href={'tel:'+phone}>{callLabel}</a>{brand.whatsappNumber&&<a href={'https://wa.me/'+String(brand.whatsappNumber).replace(/\\D/g,'')} target="_blank" rel="noopener noreferrer">WHATSAPP</a>}</div></div>
+   <div className="registration-utility"><span>PRIVATE CLIENT SERVICES <i>·</i> NIGERIA</span><div><a href={'tel:'+phone}>{callLabel}</a>{brand.whatsappNumber&&<a href={'https://wa.me/'+String(brand.whatsappNumber).replace(/\D/g,'')} target="_blank" rel="noopener noreferrer">WHATSAPP</a>}</div></div>
    <div className="registration-mainbar">
     <a className="registration-site-brand" href="/" aria-label={companyName+" home"}>
      {brand.logoUrl?<img src={brand.logoUrl} alt={brand.logoAlt||companyName+" logo"}/>:<svg viewBox="0 0 72 64" aria-hidden="true"><path d="M5 58V25l13-8v41M23 58V8l14-7v57M42 58V30l12-9v37M2 58h66" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="square" strokeLinejoin="miter"/></svg>}
