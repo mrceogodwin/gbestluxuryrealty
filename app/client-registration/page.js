@@ -56,7 +56,6 @@ export default function ClientRegistrationPage(){
     <div className="gbest-main-nav-actions"><a className="gbest-nav-search" href="#client-registration-form" aria-label="Go to client registration form">⌕</a></div>
    </nav>
   </div>
->
   <header className="registration-header">
    <div className="registration-hero-copy">
     <p className="registration-eyebrow">{brand.registrationEyebrow||'A MORE CONSIDERED PROPERTY JOURNEY'}</p>
