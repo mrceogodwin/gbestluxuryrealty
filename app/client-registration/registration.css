@@ -3,7 +3,7 @@
 .client-registration-shell{
  --reg-deep:#0b2117;--reg-green:#173b2b;--reg-gold:#c9ad70;--reg-paper:#f4f2e9;--reg-ink:#1b2b20;
  position:relative;isolation:isolate;min-height:100vh;margin:0;padding:22px clamp(16px,5vw,76px) 34px;
- overflow:hidden;background:radial-gradient(ellipse at 80% 0%,rgba(55,86,60,.2),transparent 32%),linear-gradient(145deg,#081b12 0%,#102c1e 52%,#0a2117 100%);
+ overflow:visible;background:radial-gradient(ellipse at 80% 0%,rgba(55,86,60,.2),transparent 32%),linear-gradient(145deg,#081b12 0%,#102c1e 52%,#0a2117 100%);
  color:#f4f1e6;font-family:'DM Sans',sans-serif
 }
 .client-registration-shell *{box-sizing:border-box}
@@ -634,53 +634,40 @@
 }
 
 
-/* Registration page footer: use the homepage footer's exact full-width palette, layout and information styling */
+/* Registration footer: mirror the live homepage footer layout and palette */
 .client-registration-shell .registration-homepage-footer{
  width:100vw!important;max-width:none!important;
  margin:34px 0 0 calc(50% - 50vw)!important;
- padding:32px max(22px,calc((100vw - 1240px)/2)) 18px!important;
- box-sizing:border-box!important;
- background:linear-gradient(130deg,#061f15,#0b3424 65%,#061e14)!important;
- color:#f8f5e9!important;border:0!important;
+ padding:27px clamp(18px,3.4vw,50px) 16px!important;
+ box-sizing:border-box!important;background:#062e1f!important;color:#fffdf6!important;
+ border:0!important;
 }
 .client-registration-shell .registration-homepage-footer .gbest-footer-standard{
- width:100%!important;max-width:1240px!important;margin:0 auto!important;
- display:grid!important;grid-template-columns:minmax(160px,1fr) minmax(0,3.4fr)!important;
- gap:25px!important;align-items:start!important;
+ width:100%!important;max-width:1460px!important;margin:0 auto!important;
+ display:grid!important;grid-template-columns:200px minmax(0,1fr)!important;
+ column-gap:28px!important;row-gap:12px!important;align-items:start!important;
 }
-.client-registration-shell .registration-homepage-footer .gbest-footer-logo{
- align-self:start!important;display:flex!important;align-items:center!important;gap:11px!important;
- color:#fffdf6!important;text-decoration:none!important;
-}
+.client-registration-shell .registration-homepage-footer .gbest-footer-logo{align-self:start!important;color:#fffdf6!important}
 .client-registration-shell .registration-homepage-footer .gbest-lockup-mark{width:42px!important;height:38px!important;flex:0 0 42px!important;color:#e8c66f!important}
 .client-registration-shell .registration-homepage-footer .gbest-footer-logo-image{display:block!important;width:100%!important;max-width:190px!important;max-height:76px!important;object-fit:contain!important;object-position:left center!important}
 .client-registration-shell .registration-homepage-footer .gbest-lockup-type{display:grid!important;gap:5px!important}
-.client-registration-shell .registration-homepage-footer .gbest-lockup-type b{color:#fffdf6!important;font-size:15px!important;letter-spacing:.08em!important}
-.client-registration-shell .registration-homepage-footer .gbest-lockup-type small{color:#c3d3c3!important;font-size:7px!important;font-weight:800!important;letter-spacing:.18em!important}
-.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{
- display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important;
-}
-.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups>div{display:grid!important;align-content:start!important;gap:9px!important;min-width:0!important}
-.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups h3{
- margin:0 0 4px!important;color:#e8c66f!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.12em!important;
-}
-.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups a{
- color:#d7e1d7!important;font-size:9px!important;line-height:1.4!important;text-decoration:none!important;
-}
-.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups a:hover{color:#d8ef83!important}
-.client-registration-shell .registration-homepage-footer .gbest-footer-bottom{
- grid-column:1/-1!important;display:flex!important;justify-content:space-between!important;gap:15px!important;
- margin-top:10px!important;padding-top:15px!important;border-top:1px solid rgba(255,255,255,.17)!important;
- color:#c1d0c2!important;font-size:8px!important;
-}
-@media(max-width:900px){
- .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.client-registration-shell .registration-homepage-footer .gbest-lockup-type b{color:#fffdf6!important;font-size:23px!important;letter-spacing:.08em!important}
+.client-registration-shell .registration-homepage-footer .gbest-lockup-type small{color:#d8d5b6!important;font-size:7px!important;font-weight:800!important;letter-spacing:.18em!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:15px!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups>div{display:grid!important;align-content:start!important;gap:7px!important;min-width:0!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups h3{margin:0 0 4px!important;color:#e8c66f!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.12em!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups a{color:#dce6dc!important;font-size:8px!important;line-height:1.35!important;text-decoration:none!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups a:hover{color:#e8c66f!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-bottom{grid-column:1/-1!important;max-width:none!important;margin:12px auto 0!important;padding-top:12px!important;border-top:1px solid rgba(255,255,255,.18)!important;display:flex!important;justify-content:space-between!important;gap:14px!important;color:#d1dbd0!important;font-size:7px!important}
+@media(max-width:1150px){
+ .client-registration-shell .registration-homepage-footer .gbest-footer-standard{grid-template-columns:180px minmax(0,1fr)!important;column-gap:20px!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{gap:10px!important}
 }
 @media(max-width:760px){
- .client-registration-shell .registration-homepage-footer{margin-top:28px!important;padding:26px 16px 15px!important}
+ .client-registration-shell .registration-homepage-footer{margin-top:28px!important;padding:23px 12px 13px!important}
  .client-registration-shell .registration-homepage-footer .gbest-footer-standard{grid-template-columns:1fr!important;gap:18px!important;text-align:center!important}
  .client-registration-shell .registration-homepage-footer .gbest-footer-logo{justify-content:center!important}
  .client-registration-shell .registration-homepage-footer .gbest-footer-logo-image{max-width:190px!important;max-height:74px!important;object-position:center!important}
- .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;text-align:left!important}
- .client-registration-shell .registration-homepage-footer .gbest-footer-bottom{flex-direction:column!important;gap:7px!important;text-align:center!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:17px!important;text-align:left!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-bottom{flex-direction:column!important;gap:7px!important;text-align:center!important;line-height:1.6!important}
 }
