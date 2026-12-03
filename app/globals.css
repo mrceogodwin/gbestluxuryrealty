@@ -8203,3 +8203,24 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-main-footer>.footer-community-panel .social-platform-grid{justify-content:center!important}
  .gbest-site-root .gbest-main-footer>.footer-community-panel .footer-newsletter{width:100%!important}
 }
+
+
+/* Keep the Property Letter in its original pre-footer position */
+.gbest-site-root .gbest-newsletter-before-footer{
+  display:block!important;
+  width:min(1120px,calc(100% - 48px))!important;
+  max-width:1120px!important;
+  margin:26px auto 52px!important;
+  padding:0!important;
+}
+.gbest-site-root .gbest-newsletter-before-footer>.footer-newsletter{
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+}
+@media(max-width:700px){
+  .gbest-site-root .gbest-newsletter-before-footer{
+    width:calc(100% - 32px)!important;
+    margin:20px auto 34px!important;
+  }
+}
