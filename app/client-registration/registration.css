@@ -399,3 +399,179 @@
 @media(prefers-reduced-motion:reduce){
  .registration-ticker-track{animation:none}
 }
+
+
+
+/* G-BEST private registration — warm editorial / dimensional redesign */
+.client-registration-shell{
+  --reg-deep:#18251d;
+  --reg-green:#345744;
+  --reg-gold:#b18d4f;
+  --reg-paper:#f7f4ec;
+  --reg-ink:#202820;
+  color:var(--reg-ink);
+  background:
+    radial-gradient(ellipse at 82% 12%,rgba(255,255,255,.92),transparent 34%),
+    linear-gradient(180deg,#f1eee5 0%,#e9e5da 100%);
+}
+.registration-site-header{color:#202820}
+.registration-utility{border-color:rgba(31,43,34,.13);color:#72786e}
+.registration-utility>div a{color:#34443a}
+.registration-mainbar{min-height:82px}
+.registration-site-brand{color:#9e7c42}
+.registration-site-brand b{color:#1c2a20}
+.registration-site-brand small{color:#9b7b48}
+.registration-header-actions>a{color:#36433a}
+.registration-header-actions .registration-header-cta{
+  border:1px solid #b99b65;background:linear-gradient(145deg,#fffdf7,#eee8d9);
+  color:#29372d;box-shadow:0 5px 14px rgba(45,43,31,.08),inset 0 1px #fff;
+}
+.registration-ticker{
+  background:linear-gradient(180deg,#e9e4d8,#f5f2e9);
+  border-color:rgba(49,57,45,.15);
+  box-shadow:inset 0 1px rgba(255,255,255,.85),0 3px 8px rgba(49,44,31,.035);
+}
+.registration-ticker-label,.registration-ticker-region{color:#8f713f}
+.registration-ticker-track>span{color:#39443a}
+.registration-ticker-track>span i{color:#a9874e}
+.registration-site-nav{border-color:rgba(49,57,45,.14)}
+.registration-site-nav>a{color:#465148}
+.registration-site-nav>span{color:#9a7944}
+.registration-header{
+  position:relative;isolation:isolate;
+  grid-template-columns:minmax(0,1.25fr) minmax(290px,.75fr);
+  gap:clamp(30px,5vw,76px);
+  min-height:360px;margin-top:25px;
+  border:1px solid rgba(169,143,91,.35);
+  border-radius:5px;
+  background:
+    radial-gradient(ellipse at 18% 0%,rgba(255,255,255,.98),transparent 45%),
+    linear-gradient(125deg,#fdfbf5 0%,#f2eee3 58%,#e8e1d1 100%);
+  box-shadow:0 30px 65px rgba(45,42,31,.14),0 8px 18px rgba(45,42,31,.07),inset 0 1px 0 #fff;
+  transform:translateZ(0);
+}
+.registration-header:before{
+  content:"";position:absolute;inset:10px;z-index:-1;
+  border:1px solid rgba(174,146,94,.18);border-radius:2px;pointer-events:none;
+}
+.registration-header:after{
+  right:29%;top:-48%;font-size:clamp(300px,38vw,510px);
+  color:rgba(45,65,49,.035);text-shadow:12px 18px 0 rgba(178,150,99,.035);
+}
+.registration-hero-copy .registration-eyebrow{color:#967644}
+.registration-header h1{color:#1d2a21;text-shadow:0 2px 0 rgba(255,255,255,.9)}
+.registration-header h1 i{color:#8d7144}
+.registration-intro{color:#657064}
+.registration-hero-meta{color:#657064}
+.registration-hero-meta span i{color:#a98a55}
+.registration-hero-aside{
+  align-self:center;min-height:285px;padding:27px 27px 24px;
+  border:1px solid rgba(178,150,99,.32);border-radius:4px;
+  border-left:1px solid rgba(178,150,99,.32);
+  background:linear-gradient(145deg,#fffefa 0%,#f4f0e6 72%,#ebe4d5 100%);
+  box-shadow:0 24px 42px rgba(42,42,31,.15),0 7px 14px rgba(42,42,31,.08),inset 0 1px 0 #fff;
+  transform:perspective(1100px) rotateY(-2deg) rotateX(1deg);
+  transition:transform .35s ease,box-shadow .35s ease;
+}
+.registration-hero-aside:hover{
+  transform:perspective(1100px) rotateY(0) rotateX(0) translateY(-3px);
+  box-shadow:0 29px 48px rgba(42,42,31,.17),0 8px 17px rgba(42,42,31,.08),inset 0 1px 0 #fff;
+}
+.registration-aside-index{color:#927344}
+.registration-aside-index i{color:#92978b}
+.registration-aside-rule{background:#b18d4f}
+.registration-hero-aside h2{color:#202c22}
+.registration-hero-aside>p{color:#6b7469}
+.registration-aside-options{border-color:rgba(50,60,48,.14)}
+.registration-aside-options>div{border-color:rgba(50,60,48,.14)}
+.registration-aside-options b{color:#987744}
+.registration-aside-options span{color:#515d51}
+.registration-hero-aside>a{color:#344a39}
+.registration-progress{color:#28352b}
+.registration-progress>div span{box-shadow:0 4px 10px rgba(30,45,33,.09)}
+.registration-stage-heading h2{color:#202c22}
+.registration-stage-heading p{color:#687267}
+.registration-stage-count{background:#e4dfd2;color:#79633e;border:1px solid rgba(169,143,91,.2)}
+.registration-panel{
+  border:1px solid rgba(90,91,72,.15);border-radius:4px;
+  background:linear-gradient(145deg,#fffefa 0%,#f8f6ef 100%);
+  box-shadow:0 17px 34px rgba(49,46,34,.075),0 3px 8px rgba(49,46,34,.035),inset 0 1px 0 #fff;
+}
+.registration-panel .registration-section-kicker{color:#947547}
+.registration-grid label{color:#3d493e}
+.registration-grid input,.registration-grid select,.registration-grid textarea{
+  color:#273329;background:linear-gradient(180deg,#fff 0%,#fbfaf5 100%);
+  border:1px solid #d8d5c9;border-radius:3px;
+  box-shadow:inset 0 1px 2px rgba(32,38,29,.035),0 1px 0 rgba(255,255,255,.9);
+}
+.registration-grid input:focus,.registration-grid select:focus,.registration-grid textarea:focus{
+  outline:2px solid rgba(177,141,79,.2);border-color:#b18d4f;
+}
+.registration-privacy,.registration-help{color:#747a70}
+.registration-terms{
+  background:linear-gradient(145deg,#eee9dc,#e5dece);
+  border-color:rgba(164,137,87,.3);
+  box-shadow:0 12px 24px rgba(50,45,32,.07),inset 0 1px rgba(255,255,255,.85);
+}
+.registration-terms .registration-section-kicker{color:#8c7043}
+.registration-terms h3{color:#28352a}
+.registration-terms p{color:#5f695e}
+.registration-consent{color:#344137}
+.registration-primary{
+  color:#fffaf0;background:linear-gradient(145deg,#344b39,#1c3023);
+  border:1px solid #233a29;border-radius:3px;
+  box-shadow:0 8px 18px rgba(25,47,32,.22),inset 0 1px rgba(255,255,255,.18);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.registration-primary:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 13px 24px rgba(25,47,32,.24),inset 0 1px rgba(255,255,255,.2)}
+.registration-secondary{border-radius:3px}
+.registration-footer{color:#354137;border-color:rgba(52,61,48,.16)}
+.registration-footer-main{border-color:rgba(52,61,48,.1)}
+.registration-footer-brand strong{color:#26342a}
+.registration-footer-brand small,.registration-footer-contact>small{color:#737b70}
+.registration-footer-contact>span,.registration-footer-social>span{color:#987849}
+.registration-footer-contact>a{color:#29372d}
+.registration-footer-social nav a{color:#59665a}
+.registration-footer-bottom{border-color:rgba(52,61,48,.12)}
+.registration-footer-bottom>span,.registration-footer-bottom>a{color:#777d72}
+.registration-footer-bottom>span:nth-child(2){color:#927344}
+.registration-confirmation{
+  background:linear-gradient(145deg,#fffefa,#f0ecdf);
+  border-color:rgba(169,143,91,.3);
+  box-shadow:0 25px 50px rgba(48,44,32,.13),inset 0 1px #fff;
+}
+.registration-confirmation h2{color:#26352a}
+.registration-confirmation>p:not(.registration-eyebrow){color:#697367}
+.registration-confirm-icon{background:linear-gradient(145deg,#405b44,#263d2b);box-shadow:0 8px 18px rgba(28,52,34,.2)}
+.registration-call-card{background:linear-gradient(145deg,#405744,#24392a);box-shadow:0 12px 22px rgba(25,46,30,.18)}
+.registration-payment-note{background:#eee9dc;border-color:rgba(169,143,91,.2);color:#374338}
+.registration-payment-note p{color:#657064}
+.registration-bank-details{background:#f8f6ef;border-color:#dcd7c9}
+.registration-fee-top strong,.registration-account-row>strong{color:#28372b}
+.registration-copy{background:#e8e1d2;color:#334437;border:1px solid #d4c8ae}
+.registration-inline-call{color:#84683b}
+.registration-error{color:#a13c32}
+@media(max-width:760px){
+  .registration-header{
+    grid-template-columns:1fr;gap:20px;min-height:0;
+    background:radial-gradient(ellipse at 15% 0%,#fff 0%,transparent 55%),linear-gradient(135deg,#fbf9f2,#eae4d7);
+    box-shadow:0 18px 34px rgba(45,42,31,.12),0 4px 10px rgba(45,42,31,.05),inset 0 1px #fff;
+  }
+  .registration-hero-aside{
+    min-height:0;padding:19px 17px 17px;
+    transform:none;
+    box-shadow:0 13px 24px rgba(42,42,31,.12),0 3px 7px rgba(42,42,31,.05),inset 0 1px #fff;
+  }
+  .registration-hero-aside:hover{transform:translateY(-1px)}
+  .registration-ticker{background:linear-gradient(180deg,#e8e2d5,#f5f1e8)}
+  .registration-panel{box-shadow:0 10px 22px rgba(49,46,34,.06),inset 0 1px #fff}
+  .registration-terms{background:linear-gradient(145deg,#eee9dc,#e5dece)}
+}
+@media(max-width:380px){
+  .registration-mainbar{min-height:60px}
+  .registration-site-brand b{font-size:11px}
+  .registration-header-actions .registration-header-cta{padding:9px 7px;font-size:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  .registration-hero-aside,.registration-primary{transition:none}
+}
