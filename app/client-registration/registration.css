@@ -699,7 +699,7 @@
 .registration-homepage-header .gbest-ticker-label,.registration-homepage-header .gbest-ticker-region{color:#c9b47e!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.14em!important;white-space:nowrap!important}
 .registration-homepage-header .gbest-ticker-label i,.registration-homepage-header .gbest-ticker-region i{font-style:normal!important;color:#718875!important}
 .registration-homepage-header .gbest-ticker-window{min-width:0!important;overflow:hidden!important}
-.registration-homepage-header .gbest-ticker-track{display:flex!important;width:max-content!important;align-items:center!important;animation:gbestTickerMove 38s linear infinite!important}
+.registration-homepage-header .gbest-ticker-track{display:flex!important;width:max-content!important;align-items:center!important;animation:gbestTickerTravel 38s linear infinite!important}
 .registration-homepage-header .gbest-ticker-item{display:inline-flex!important;align-items:center!important;gap:10px!important;padding-right:44px!important;color:#d9dfd4!important;font-size:8px!important;font-weight:700!important;letter-spacing:.1em!important;white-space:nowrap!important}
 .registration-homepage-header .gbest-ticker-item i{color:#e5c16b!important;font-size:7px!important;font-style:normal!important}
 .registration-homepage-header .gbest-main-nav{height:52px!important;min-height:52px!important;padding:0 clamp(18px,3.4vw,48px)!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;background:#073724!important;color:#fffdf6!important;border:0!important;border-bottom:1px solid rgba(232,198,111,.28)!important;box-shadow:none!important;position:relative!important;z-index:20!important}
