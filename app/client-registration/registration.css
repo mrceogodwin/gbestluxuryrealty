@@ -91,3 +91,108 @@
 .registration-brand-type small{display:block;margin:0;color:#d5bd78;font:800 8px/1.2 'DM Sans',Arial,sans-serif;letter-spacing:.2em}
 
 .registration-brand-image{display:block;width:auto;max-width:min(220px,42vw);height:auto;max-height:72px;object-fit:contain;object-position:left center}.registration-brand-type{min-width:0}.registration-brand-type b{display:block}
+
+
+/* G-BEST private client registration — flagship editorial experience */
+.client-registration-shell{
+ --reg-green:#173b2b;--reg-deep:#071b12;--reg-gold:#d5bd78;--reg-paper:#f3f1e7;--reg-ink:#17271d;
+ position:relative;isolation:isolate;max-width:none;min-height:100vh;margin:0;padding:22px clamp(16px,5vw,76px) 34px;
+ overflow:hidden;background:radial-gradient(ellipse at 82% 4%,rgba(57,91,62,.24),transparent 34%),linear-gradient(145deg,#071b12 0%,#102c1e 48%,#0a2117 100%);color:#f4f1e6;
+}
+.client-registration-shell:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(90deg,transparent 49.9%,rgba(213,189,120,.12) 50%,transparent 50.1%),linear-gradient(rgba(213,189,120,.08) 1px,transparent 1px);background-size:180px 100%,100% 180px;mask-image:linear-gradient(180deg,#000,transparent 78%)}
+.registration-topbar{max-width:1440px;margin:0 auto 30px;padding:0 0 15px;border-color:rgba(230,224,200,.18)}
+.registration-back{color:#eee9d9}
+.registration-topbar>span,.registration-footer span{color:#b9c5b7}
+.registration-header{
+ max-width:1440px;min-height:350px;margin:0 auto;border:1px solid rgba(213,189,120,.24);border-radius:5px;
+ padding:clamp(30px,5vw,64px);background:radial-gradient(ellipse at 88% 15%,rgba(213,189,120,.13),transparent 35%),linear-gradient(115deg,#0c261a 0%,#153d2a 62%,#1b4932 100%);
+ box-shadow:0 30px 90px rgba(0,0,0,.22)
+}
+.registration-header:before{content:"";position:absolute;inset:14px;border:1px solid rgba(213,189,120,.12);pointer-events:none}
+.registration-header:after{right:6%;top:-45%;font-size:clamp(300px,40vw,520px);color:rgba(255,255,255,.035)}
+.registration-brand-lockup{position:relative;z-index:1}
+.registration-brand-mark{width:52px;height:48px;flex-basis:52px}
+.registration-brand-type b{font-size:18px;letter-spacing:.08em}
+.registration-eyebrow{margin:34px 0 14px}
+.registration-header h1{max-width:900px;font-size:clamp(45px,6.7vw,82px);letter-spacing:-.045em}
+.registration-intro{max-width:560px;color:#d4dfd3}
+.registration-hero-meta{color:#d4c89e}
+.registration-progress{
+ max-width:1000px;margin:25px auto 28px;padding:14px 18px;border:1px solid rgba(226,224,201,.15);border-radius:4px;background:rgba(255,255,255,.035)
+}
+.registration-progress>div{color:#aab8aa}
+.registration-progress>div span{border-color:rgba(224,220,195,.35);color:#d7d8c8}
+.registration-progress>div.active{color:#f3eddb}
+.registration-progress>div.active span{background:#d5bd78;border-color:#d5bd78;color:#102719}
+.registration-progress>i{background:rgba(224,220,195,.22)}
+.registration-progress>i.active{background:#d5bd78}
+.registration-form{max-width:1000px;gap:17px}
+.registration-stage-heading{align-items:flex-end;border-color:rgba(226,224,201,.2);padding:0 0 20px}
+.registration-section-kicker{color:#a88b51}
+.registration-stage-heading h2{color:#f5f0e2;font-size:clamp(30px,4vw,44px)}
+.registration-stage-heading p{color:#b9c5b7;max-width:680px}
+.registration-stage-count{color:#b6bcae}
+.registration-stage-content{gap:14px}
+.registration-panel{
+ position:relative;background:linear-gradient(135deg,#f7f5eb 0%,#eeefe4 100%);border:1px solid rgba(213,189,120,.34);
+ border-radius:4px;padding:clamp(20px,3vw,34px);box-shadow:0 18px 48px rgba(0,0,0,.13)
+}
+.registration-panel:before{content:"";position:absolute;left:0;top:20px;bottom:20px;width:2px;background:linear-gradient(180deg,#d5bd78,rgba(213,189,120,0))}
+.registration-grid{gap:19px 22px}
+.registration-grid label{color:#334638;font-size:11px;letter-spacing:.015em}
+.registration-grid input,.registration-grid select,.registration-grid textarea{
+ min-height:54px;border:1px solid #d4dccc;border-radius:3px;background:#fbfaf5;padding:14px 15px;color:#17271d;font-size:14px;transition:border-color .18s,box-shadow .18s,background .18s
+}
+.registration-grid input:hover,.registration-grid select:hover,.registration-grid textarea:hover{border-color:#aebd9f;background:#fff}
+.registration-grid input:focus,.registration-grid select:focus,.registration-grid textarea:focus{border-color:#9a814d;box-shadow:0 0 0 3px rgba(154,129,77,.13);background:#fff}
+.registration-privacy{color:#738071}
+.registration-terms{background:linear-gradient(120deg,#173b2b,#0f2d1e);border-color:rgba(213,189,120,.35);color:#f5f0e2}
+.registration-terms:before{background:#d5bd78}
+.registration-terms .registration-section-kicker{color:#d5bd78}
+.registration-terms h3{color:#f5f0e2}
+.registration-terms p{color:#d1dbce}
+.registration-consent{color:#f0eddf}
+.registration-consent input{accent-color:#b89b5d}
+.registration-primary,.registration-primary-link{
+ min-height:58px;border:1px solid #d5bd78;border-radius:3px;padding:16px 25px;background:#d5bd78;color:#102719;
+ font-size:9px;letter-spacing:.14em;box-shadow:0 8px 24px rgba(0,0,0,.14)
+}
+.registration-primary:hover,.registration-primary-link:hover{background:#e4d19c;border-color:#e4d19c;color:#102719}
+.registration-primary:disabled{background:#a99a72}
+.registration-bank-details{border-color:#d6ddce;background:#e9eddf;border-radius:3px}
+.registration-payment-note{border-left-color:#b99a59;background:#f8f6ed}
+.registration-confirmation{max-width:760px;margin:38px auto;border:1px solid rgba(213,189,120,.38);border-radius:4px;background:linear-gradient(135deg,#f7f5eb,#e9eddf);color:#17271d}
+.registration-confirmation .registration-eyebrow{color:#927443}
+.registration-call-card{background:linear-gradient(120deg,#0d2a1c,#1a4931);border:1px solid rgba(213,189,120,.4);border-radius:3px}
+.registration-footer{max-width:1440px;margin:34px auto 0;padding-top:19px;border-color:rgba(226,224,201,.2)}
+.registration-footer>div strong,.registration-footer>a{color:#f1ecdc}
+.registration-footer nav a{color:#bac6b7}
+.registration-footer nav a:hover,.registration-footer>a:hover{color:#d5bd78}
+.registration-error{border-radius:3px}
+@media(max-width:700px){
+ .client-registration-shell{padding:12px 12px 24px}
+ .registration-topbar{margin-bottom:14px;padding-bottom:12px}
+ .registration-header{min-height:0;padding:25px 20px 28px;border-radius:4px}
+ .registration-header:before{inset:8px}
+ .registration-header:after{right:-15%;top:-4%;font-size:260px}
+ .registration-brand-mark{width:44px;height:42px;flex-basis:44px}
+ .registration-brand-type b{font-size:15px}
+ .registration-eyebrow{margin-top:29px;font-size:8px;letter-spacing:.16em}
+ .registration-header h1{font-size:clamp(39px,10.5vw,58px)}
+ .registration-intro{font-size:12px;line-height:1.75}
+ .registration-hero-meta{font-size:7px;line-height:1.8}
+ .registration-progress{margin:17px 0 22px;padding:11px 10px}
+ .registration-stage-heading{padding-bottom:15px}
+ .registration-stage-heading h2{font-size:28px}
+ .registration-panel{padding:19px 16px}
+ .registration-panel:before{top:15px;bottom:15px}
+ .registration-grid{gap:13px}
+ .registration-grid input,.registration-grid select,.registration-grid textarea{min-height:51px;font-size:14px}
+ .registration-primary{min-height:54px;padding:14px 16px;font-size:8px;letter-spacing:.09em}
+ .registration-footer{margin-top:25px;padding-top:16px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .registration-panel{transition:transform .2s ease,box-shadow .2s ease}
+ .registration-panel:focus-within{box-shadow:0 22px 54px rgba(0,0,0,.17)}
+ .registration-primary,.registration-primary-link{transition:background .18s,border-color .18s,transform .18s,box-shadow .18s}
+}
