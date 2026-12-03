@@ -6976,3 +6976,44 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .footer-newsletter button{min-width:78px!important;padding:0 7px!important;font-size:6.5px!important}
 }
 @media(prefers-reduced-motion:reduce){.footer-newsletter,.footer-newsletter:hover,.footer-newsletter button{transition:none!important;transform:none!important}}
+
+
+/* Homepage mobile header fix: keep the primary navigation in one compact row below the ticker. */
+@media(max-width:760px){
+ .gbest-site-root .gbest-main-nav{
+  display:flex!important;flex-direction:row!important;align-items:center!important;
+  justify-content:space-between!important;gap:8px!important;
+  width:100%!important;min-height:42px!important;height:42px!important;
+  padding:0 12px!important;overflow:hidden!important;
+ }
+ .gbest-site-root .gbest-main-nav-links{
+  display:flex!important;flex:1 1 auto!important;flex-direction:row!important;
+  align-items:center!important;justify-content:flex-start!important;
+  width:auto!important;min-width:0!important;gap:clamp(11px,3.1vw,18px)!important;
+  overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;
+  scrollbar-width:none!important;-webkit-overflow-scrolling:touch!important;
+ }
+ .gbest-site-root .gbest-main-nav-links::-webkit-scrollbar{display:none!important}
+ .gbest-site-root .gbest-main-nav-links a,
+ .gbest-site-root .gbest-main-nav-links a:nth-child(n+4){
+  display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;
+  padding:7px 0!important;font-size:8px!important;line-height:1!important;
+ }
+ .gbest-site-root .gbest-main-nav-actions{
+  display:flex!important;flex:0 0 auto!important;flex-direction:row!important;
+  align-items:center!important;justify-content:center!important;width:auto!important;
+  gap:0!important;margin:0!important;
+ }
+ .gbest-site-root .gbest-main-nav-actions .gbest-nav-search{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:28px!important;height:28px!important;flex:0 0 28px!important;padding:0!important;
+  border:1px solid rgba(232,198,111,.6)!important;border-radius:50%!important;
+  color:#f5e6b4!important;font-size:15px!important;line-height:1!important;
+ }
+}
+@media(max-width:380px){
+ .gbest-site-root .gbest-main-nav{height:40px!important;min-height:40px!important;padding:0 8px!important}
+ .gbest-site-root .gbest-main-nav-links{gap:10px!important}
+ .gbest-site-root .gbest-main-nav-links a,
+ .gbest-site-root .gbest-main-nav-links a:nth-child(n+4){font-size:7px!important}
+}
