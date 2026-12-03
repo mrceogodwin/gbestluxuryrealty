@@ -7894,3 +7894,19 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .inspection-card-heading>div>p:last-child{font-size:9px}
  .inspection-secure-label{display:none}
 }
+
+
+/* Hero copy: reduce clutter and keep the typewriter line from moving content */
+.gbest-site-root .gbest-hero-copy h1{min-height:2.18em!important}
+.gbest-site-root .gbest-hero-copy h1 .gbest-hero-rotating-phrase{display:grid!important;grid-template-area:none!important;grid-template-columns:1fr!important;align-items:start!important;position:relative!important;width:max-content!important;max-width:100%!important;min-height:1.18em!important;white-space:nowrap!important;vertical-align:top!important}
+.gbest-site-root .gbest-hero-phrase-sizer,.gbest-site-root .gbest-hero-phrase-text{grid-column:1!important;grid-row:1!important;white-space:nowrap!important}
+.gbest-site-root .gbest-hero-phrase-sizer{visibility:hidden!important;pointer-events:none!important}
+.gbest-site-root .gbest-hero-phrase-text{display:block!important}
+.gbest-site-root .gbest-hero-typing-caret{display:none!important}
+.gbest-site-root .gbest-hero-description{max-width:390px!important;margin-top:0!important;font-size:12px!important;line-height:1.5!important}
+.gbest-site-root .gbest-hero-assurance,.gbest-site-root .gbest-hero-location{display:none!important}
+@media(max-width:680px){
+ .gbest-site-root .gbest-hero-copy h1{min-height:2.2em!important}
+ .gbest-site-root .gbest-hero-copy h1 .gbest-hero-rotating-phrase{min-height:1.2em!important}
+ .gbest-site-root .gbest-hero-description{max-width:300px!important;font-size:10px!important;line-height:1.45!important;margin-bottom:14px!important}
+}
