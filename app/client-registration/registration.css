@@ -174,3 +174,87 @@
 @media(prefers-reduced-motion:reduce){
  .registration-primary,.registration-primary-link,.registration-footer-social nav a{transition:none}
 }
+
+
+/* Private client footer — simplified, aligned and responsive */
+.registration-footer{
+  margin-top:34px;
+  border-top:1px solid rgba(226,224,201,.2);
+}
+.registration-footer-main{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto auto;
+  align-items:center;
+  column-gap:clamp(28px,5vw,72px);
+  row-gap:18px;
+  padding:25px 0 23px;
+}
+.registration-footer-brand{gap:11px}
+.registration-footer-brand>svg{width:34px;height:32px;flex-basis:34px}
+.registration-footer-brand>img{max-width:145px;max-height:40px}
+.registration-footer-brand>span{gap:4px}
+.registration-footer-brand strong{font-size:9px;letter-spacing:.11em}
+.registration-footer-brand small{font-size:7px;letter-spacing:.12em}
+.registration-footer-contact,.registration-footer-social{gap:8px}
+.registration-footer-contact>span,.registration-footer-social>span{
+  color:#c5ad79;
+  font-size:7px;
+  letter-spacing:.17em;
+}
+.registration-footer-contact>a{font-size:13px;letter-spacing:.015em}
+.registration-footer-contact>small{font-size:8px}
+.registration-footer-social nav{gap:13px}
+.registration-footer-social nav a{width:20px;height:20px;color:#d8dfd3}
+.registration-footer-social nav a svg{width:16px;height:16px}
+.registration-footer-social nav a:hover{transform:none;color:var(--reg-gold)}
+.registration-footer-bottom{
+  min-height:42px;
+  padding:10px 0 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+.registration-footer-bottom>span,.registration-footer-bottom>a{
+  font-size:7px;
+  letter-spacing:.09em;
+}
+@media(max-width:760px){
+  .registration-footer{margin-top:25px}
+  .registration-footer-main{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    column-gap:16px;
+    row-gap:17px;
+    padding:19px 0 17px;
+  }
+  .registration-footer-brand{
+    grid-column:1/-1;
+    padding:0 0 15px;
+    border-bottom:1px solid rgba(224,220,195,.13);
+  }
+  .registration-footer-contact,.registration-footer-social{
+    align-self:start;
+    gap:7px;
+  }
+  .registration-footer-contact>a{font-size:12px}
+  .registration-footer-contact>small{max-width:170px;font-size:8px;line-height:1.5}
+  .registration-footer-social nav{gap:13px}
+  .registration-footer-social nav a{width:21px;height:21px}
+  .registration-footer-social nav a svg{width:17px;height:17px}
+  .registration-footer-bottom{
+    min-height:0;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:7px 12px;
+    padding:11px 0 0;
+  }
+  .registration-footer-bottom>span:first-child{flex:1 0 100%}
+  .registration-footer-bottom>span,.registration-footer-bottom>a{font-size:6.5px}
+}
+@media(max-width:360px){
+  .registration-footer-main{column-gap:10px}
+  .registration-footer-contact>a{font-size:11px}
+  .registration-footer-social nav{gap:10px}
+  .registration-footer-bottom{column-gap:8px}
+}
