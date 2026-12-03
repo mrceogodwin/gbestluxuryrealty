@@ -671,3 +671,68 @@
  .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:17px!important;text-align:left!important}
  .client-registration-shell .registration-homepage-footer .gbest-footer-bottom{flex-direction:column!important;gap:7px!important;text-align:center!important;line-height:1.6!important}
 }
+
+/* Private client page header — same masthead system as the public homepage */
+.registration-homepage-header{
+ width:min(100%,1320px)!important;margin:0 auto!important;
+ color:#fffdf6!important;font-family:Inter,Arial,sans-serif!important;
+}
+.registration-homepage-header .gbest-contact-row{
+ min-height:48px!important;padding:5px clamp(18px,3.4vw,48px)!important;
+ display:flex!important;align-items:center!important;justify-content:space-between!important;
+ gap:clamp(10px,2vw,28px)!important;background:#062d1e!important;color:#f7f4e9!important;
+ border-bottom:1px solid rgba(225,195,113,.22)!important;
+}
+.registration-homepage-header .gbest-brand-lockup{display:flex!important;align-items:center!important;gap:8px!important;flex:0 1 auto!important;min-width:0!important;color:#fffdf6!important;text-decoration:none!important}
+.registration-homepage-header .gbest-lockup-mark{width:38px!important;height:36px!important;flex:0 0 38px!important;color:#e5c16b!important}
+.registration-homepage-header .gbest-brand-logo-image{display:block!important;width:125px!important;height:38px!important;max-width:145px!important;object-fit:contain!important}
+.registration-homepage-header .gbest-lockup-type{display:flex!important;flex-direction:column!important;gap:4px!important;white-space:nowrap!important}
+.registration-homepage-header .gbest-lockup-type b{display:block!important;color:#fffdf6!important;font:800 21px/.9 'Barlow Condensed',sans-serif!important;letter-spacing:.02em!important}
+.registration-homepage-header .gbest-lockup-type small{display:block!important;margin-top:2px!important;color:#c9c29a!important;font:700 7px/1.2 'DM Mono',monospace!important;letter-spacing:.13em!important}
+.registration-homepage-header .gbest-company-promise{flex:1 1 auto!important;justify-self:center!important;color:#e1d4a9!important;font:600 9px 'DM Mono',monospace!important;letter-spacing:.04em!important;text-align:center!important}
+.registration-homepage-header .gbest-header-cta-group{display:flex!important;align-items:center!important;justify-content:flex-end!important;flex:0 0 auto!important;gap:9px!important;white-space:nowrap!important}
+.registration-homepage-header .gbest-header-cta-group a{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:36px!important;padding:0 14px!important;border:1px solid #e8c66f!important;border-radius:4px!important;font:800 9px/1 'DM Mono',monospace!important;letter-spacing:.035em!important;white-space:nowrap!important;text-decoration:none!important}
+.registration-homepage-header .gbest-header-cta-group .nav-register{background:transparent!important;color:#f6f2e6!important}
+.registration-homepage-header .gbest-header-cta-group .navbtn{background:#e8c66f!important;color:#173b2b!important}
+.registration-homepage-header .gbest-contact-links{display:none!important}
+.registration-homepage-header .gbest-header-ticker{height:31px!important;display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;align-items:center!important;gap:18px!important;overflow:hidden!important;padding:0 18px!important;border-bottom:1px solid rgba(225,195,113,.22)!important;background:#082f20!important}
+.registration-homepage-header .gbest-ticker-label,.registration-homepage-header .gbest-ticker-region{color:#c9b47e!important;font:800 7px 'DM Mono',monospace!important;letter-spacing:.14em!important;white-space:nowrap!important}
+.registration-homepage-header .gbest-ticker-label i,.registration-homepage-header .gbest-ticker-region i{font-style:normal!important;color:#718875!important}
+.registration-homepage-header .gbest-ticker-window{min-width:0!important;overflow:hidden!important}
+.registration-homepage-header .gbest-ticker-track{display:flex!important;width:max-content!important;align-items:center!important;animation:gbestTickerMove 38s linear infinite!important}
+.registration-homepage-header .gbest-ticker-item{display:inline-flex!important;align-items:center!important;gap:10px!important;padding-right:44px!important;color:#d9dfd4!important;font-size:8px!important;font-weight:700!important;letter-spacing:.1em!important;white-space:nowrap!important}
+.registration-homepage-header .gbest-ticker-item i{color:#e5c16b!important;font-size:7px!important;font-style:normal!important}
+.registration-homepage-header .gbest-main-nav{height:52px!important;min-height:52px!important;padding:0 clamp(18px,3.4vw,48px)!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;background:#073724!important;color:#fffdf6!important;border:0!important;border-bottom:1px solid rgba(232,198,111,.28)!important;box-shadow:none!important;position:relative!important;z-index:20!important}
+.registration-homepage-header .gbest-main-nav-links,.registration-homepage-header .gbest-main-nav-actions{display:flex!important;align-items:center!important;gap:clamp(10px,1.55vw,23px)!important;min-width:0!important;white-space:nowrap!important}
+.registration-homepage-header .gbest-main-nav-links a{position:relative!important;color:#f1f2e8!important;font-size:10px!important;font-weight:700!important;padding:18px 0!important;text-decoration:none!important}
+.registration-homepage-header .gbest-main-nav-links a:hover,.registration-homepage-header .gbest-main-nav-links a.is-active{color:#e8c76d!important}
+.registration-homepage-header .gbest-main-nav-links a.is-active:after{content:""!important;position:absolute!important;left:0!important;right:0!important;bottom:8px!important;height:2px!important;background:#e8c76d!important}
+.registration-homepage-header .gbest-main-nav-actions .gbest-nav-search{color:#fffdf6!important;font-size:22px!important;line-height:1!important;padding:5px 8px!important;text-decoration:none!important}
+@media(max-width:760px){
+ .registration-homepage-header .gbest-contact-row{min-height:58px!important;height:auto!important;padding:7px 10px!important;gap:7px!important;overflow:visible!important}
+ .registration-homepage-header .gbest-brand-lockup{gap:5px!important}
+ .registration-homepage-header .gbest-lockup-mark{width:28px!important;height:29px!important;flex-basis:28px!important}
+ .registration-homepage-header .gbest-brand-logo-image{width:88px!important;height:31px!important;max-width:88px!important}
+ .registration-homepage-header .gbest-lockup-type b{font-size:17px!important}
+ .registration-homepage-header .gbest-lockup-type small{font-size:6px!important;letter-spacing:.1em!important}
+ .registration-homepage-header .gbest-company-promise{display:none!important}
+ .registration-homepage-header .gbest-header-cta-group{gap:5px!important;margin-left:auto!important}
+ .registration-homepage-header .gbest-header-cta-group a{min-height:31px!important;height:31px!important;padding:0 7px!important;font-size:7px!important;letter-spacing:-.025em!important}
+ .registration-homepage-header .gbest-header-ticker{grid-template-columns:auto minmax(0,1fr)!important;gap:10px!important;padding:0 10px!important}
+ .registration-homepage-header .gbest-ticker-region{display:none!important}
+ .registration-homepage-header .gbest-main-nav{height:auto!important;min-height:43px!important;padding:0 10px!important;overflow-x:auto!important;scrollbar-width:none!important}
+ .registration-homepage-header .gbest-main-nav::-webkit-scrollbar{display:none!important}
+ .registration-homepage-header .gbest-main-nav-links{gap:13px!important}
+ .registration-homepage-header .gbest-main-nav-links a{font-size:8px!important;padding:15px 0!important}
+ .registration-homepage-header .gbest-main-nav-actions{display:none!important}
+}
+@media(max-width:390px){
+ .registration-homepage-header .gbest-contact-row{padding-left:7px!important;padding-right:7px!important;gap:4px!important}
+ .registration-homepage-header .gbest-lockup-mark{width:24px!important;height:26px!important;flex-basis:24px!important}
+ .registration-homepage-header .gbest-lockup-type b{font-size:15px!important}
+ .registration-homepage-header .gbest-lockup-type small{font-size:5px!important}
+ .registration-homepage-header .gbest-header-cta-group{gap:4px!important}
+ .registration-homepage-header .gbest-header-cta-group a{padding:0 5px!important;font-size:6px!important}
+ .registration-homepage-header .gbest-main-nav-links{gap:10px!important}
+ .registration-homepage-header .gbest-main-nav-links a{font-size:7px!important}
+}
