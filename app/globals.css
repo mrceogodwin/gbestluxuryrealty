@@ -6817,3 +6817,56 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .property-modal-actionbar button{padding:0 7px!important;font-size:6.5px!important}
  .gbest-site-root .property-modal-actionbar .property-modal-talk{min-width:88px!important}
 }
+
+
+/* Slim editorial ticker between the brand row and primary navigation */
+.gbest-site-root .gbest-header-ticker{
+  min-height:29px!important;height:29px!important;padding:0 clamp(16px,3.4vw,48px)!important;
+  display:flex!important;align-items:center!important;gap:22px!important;overflow:hidden!important;
+  background:#f3f0e5!important;color:#173b2b!important;
+  border-bottom:1px solid rgba(177,139,77,.28)!important;
+}
+.gbest-site-root .gbest-ticker-label,
+.gbest-site-root .gbest-ticker-region{
+  flex:0 0 auto!important;display:inline-flex!important;align-items:center!important;gap:6px!important;
+  color:#8b7042!important;font:700 7px/1 'DM Mono',monospace!important;
+  letter-spacing:.13em!important;white-space:nowrap!important;
+}
+.gbest-site-root .gbest-ticker-label i,
+.gbest-site-root .gbest-ticker-region i{font-style:normal!important;color:#c5a568!important}
+.gbest-site-root .gbest-ticker-window{
+  flex:1 1 auto!important;min-width:0!important;overflow:hidden!important;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)!important;
+  mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)!important;
+}
+.gbest-site-root .gbest-ticker-track{
+  display:flex!important;align-items:center!important;width:max-content!important;min-width:max-content!important;
+  animation:gbestTickerTravel 38s linear infinite!important;will-change:transform!important;
+}
+.gbest-site-root .gbest-header-ticker:hover .gbest-ticker-track{animation-play-state:paused!important}
+.gbest-site-root .gbest-ticker-item{
+  display:inline-flex!important;align-items:center!important;gap:11px!important;padding:0 26px!important;
+  color:#596b5d!important;font:600 8px/1 'DM Mono',monospace!important;
+  letter-spacing:.105em!important;white-space:nowrap!important;
+}
+.gbest-site-root .gbest-ticker-item i{
+  color:#b28a49!important;font:normal 7px/1 Arial,sans-serif!important;
+}
+@keyframes gbestTickerTravel{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:760px){
+ .gbest-site-root .gbest-header-ticker{
+  min-height:25px!important;height:25px!important;padding:0 10px!important;gap:10px!important;
+ }
+ .gbest-site-root .gbest-ticker-label{font-size:6px!important;letter-spacing:.07em!important;gap:3px!important}
+ .gbest-site-root .gbest-ticker-region{display:none!important}
+ .gbest-site-root .gbest-ticker-item{gap:8px!important;padding:0 17px!important;font-size:7px!important;letter-spacing:.075em!important}
+ .gbest-site-root .gbest-ticker-track{animation-duration:32s!important}
+}
+@media(max-width:360px){
+ .gbest-site-root .gbest-header-ticker{padding:0 7px!important;gap:7px!important}
+ .gbest-site-root .gbest-ticker-label{font-size:5.5px!important}
+ .gbest-site-root .gbest-ticker-item{padding:0 13px!important;font-size:6.5px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .gbest-site-root .gbest-ticker-track{animation:none!important;transform:none!important}
+}
