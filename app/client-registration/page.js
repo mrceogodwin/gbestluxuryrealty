@@ -49,7 +49,7 @@ export default function ClientRegistrationPage(){
    <div className="gbest-header-ticker" aria-label="G-BEST updates" style={{display:homepageContent.header_ticker?.visible===false?'none':undefined}}>
     <span className="gbest-ticker-label">G-BEST <i>／</i> PROPERTY NOTES</span>
     <div className="gbest-ticker-window"><div className="gbest-ticker-track">{[...(homepageContent.header_ticker?.cards||[{title:'VERIFIED PROPERTY OPPORTUNITIES'},{title:'PHYSICAL INSPECTIONS ACROSS NIGERIA'},{title:'PRIVATE CLIENT SERVICE'},{title:'BUY · SELL · INVEST WITH CONFIDENCE'}]),...(homepageContent.header_ticker?.cards||[{title:'VERIFIED PROPERTY OPPORTUNITIES'},{title:'PHYSICAL INSPECTIONS ACROSS NIGERIA'},{title:'PRIVATE CLIENT SERVICE'},{title:'BUY · SELL · INVEST WITH CONFIDENCE'}])].map((item,index)=><span className="gbest-ticker-item" key={index}><i aria-hidden="true">◆</i>{item.title}</span>)}</div></div>
-    <span className="gbest-ticker-region">NIGERIA <i>·</i> 01</span>
+    
    </div>
    <nav className="gbest-main-nav" aria-label="Main navigation">
     <div className="gbest-main-nav-links"><a href="/">Home</a><a href="/#properties">Properties⌄</a><a href="/#categories">Land & Plots⌄</a><a href="/#properties">Why G-BEST</a><a href="/#services">Services⌄</a><a href="/contact">Contact</a><a className="is-active" href="/client-registration">Private Client</a></div>
