@@ -8246,3 +8246,67 @@ body:has(.gbest-site-root){background:#e9eee7!important}
     gap:10px!important;
   }
 }
+
+
+/* Inspection desk: make every field label and helper line unmistakably readable,
+   including Safari/iOS text rendering. */
+.gbest-site-root #inspection .formbox form,
+.gbest-site-root #inspection .formbox form label,
+.gbest-site-root #inspection .formbox form label *{
+  opacity:1!important;
+  text-shadow:none!important;
+}
+.gbest-site-root #inspection .formbox form label,
+.gbest-site-root #inspection .formbox form>label,
+.gbest-site-root #inspection .formbox form .two>label{
+  color:#fff8e9!important;
+  -webkit-text-fill-color:#fff8e9!important;
+  font-family:'DM Sans',Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:800!important;
+  line-height:1.4!important;
+  letter-spacing:.025em!important;
+}
+.gbest-site-root #inspection .formbox form label .field-hint,
+.gbest-site-root #inspection .formbox form label small,
+.gbest-site-root #inspection .formbox .field-hint{
+  display:block!important;
+  color:#e5eee4!important;
+  -webkit-text-fill-color:#e5eee4!important;
+  opacity:1!important;
+  font-family:'DM Sans',Arial,sans-serif!important;
+  font-size:12px!important;
+  font-weight:600!important;
+  line-height:1.5!important;
+}
+.gbest-site-root #inspection .formbox .inspection-appointment-heading strong,
+.gbest-site-root #inspection .formbox .inspection-appointment-heading small,
+.gbest-site-root #inspection .formbox .fine,
+.gbest-site-root #inspection .formbox .consent,
+.gbest-site-root #inspection .inspection-login-link,
+.gbest-site-root #inspection .inspection-login-link a{
+  opacity:1!important;
+  text-shadow:none!important;
+}
+.gbest-site-root #inspection .formbox .fine{
+  color:#e5eee4!important;
+  -webkit-text-fill-color:#e5eee4!important;
+  font-size:12px!important;
+  font-weight:600!important;
+}
+.gbest-site-root #inspection .formbox input::placeholder,
+.gbest-site-root #inspection .formbox textarea::placeholder{
+  color:#596b5e!important;
+  -webkit-text-fill-color:#596b5e!important;
+  opacity:1!important;
+  font-weight:600!important;
+}
+@media(max-width:600px){
+  .gbest-site-root #inspection .formbox form label,
+  .gbest-site-root #inspection .formbox form>label,
+  .gbest-site-root #inspection .formbox form .two>label{font-size:13px!important}
+  .gbest-site-root #inspection .formbox form label .field-hint,
+  .gbest-site-root #inspection .formbox form label small,
+  .gbest-site-root #inspection .formbox .field-hint,
+  .gbest-site-root #inspection .formbox .fine{font-size:12px!important}
+}
