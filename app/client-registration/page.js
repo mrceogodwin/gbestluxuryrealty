@@ -73,15 +73,20 @@ export default function ClientRegistrationPage(){
    </div>
    {error&&<p role="alert" className="registration-error">{error}</p>}
   </form>}
-  <footer className="registration-footer">
-   <div className="registration-footer-main">
-    <a href="/" className="registration-footer-brand" aria-label={companyName+" home"}>
+  <footer className="registration-footer gbest-registration-footer">
+   <div className="registration-footer-standard">
+    <a className="registration-footer-logo" href="/" aria-label={companyName+" home"}>
      {brand.logoUrl?<img src={brand.logoUrl} alt={brand.logoAlt||companyName+" logo"}/>:<svg viewBox="0 0 72 64" aria-hidden="true"><path d="M5 58V25l13-8v41M23 58V8l14-7v57M42 58V30l12-9v37M2 58h66" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="square" strokeLinejoin="miter"/></svg>}
-     <span><strong>{companyName.toUpperCase()}</strong><small>{brand.footerDescriptor||"PROPERTY · PEOPLE · PERSPECTIVE"}</small></span>
+     <span><b>{brand.footerBrandTitle||"G-BEST"}</b><small>{brand.footerBrandSubtitle||"LUXURY REALTY"}</small></span>
     </a>
-    <div className="registration-footer-contact"><span>PERSONAL ASSISTANCE</span><a href={"tel:"+phone}>{callLabel}</a><small>Speak with our client services team</small></div>
-    <div className="registration-footer-social"><span>FOLLOW G-BEST</span><nav aria-label={companyName+" social media"}>{socials.map(s=><a href={s.href} key={s.label} aria-label={s.label} title={s.label} target="_blank" rel="noopener noreferrer">{s.label==='Instagram'?<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" strokeWidth="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" strokeWidth="1.8"/><circle cx="17.7" cy="6.6" r="1.15" fill="currentColor"/></svg>:s.label==='Facebook'?<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.7 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5H17V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.6V13h2.7v8z"/></svg>:<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2.5c.4 3.1 2.1 4.9 5 5.1v3.4a9.4 9.4 0 0 1-5-1.6v6.8c0 4.1-2.3 6.7-6.4 6.7a6.2 6.2 0 0 1-6.4-6.2c0-4 3.8-6.7 8.3-5.8v3.6c-2.2-.7-4.5.3-4.5 2.3 0 1.4 1.1 2.5 2.6 2.5 1.7 0 2.6-1.1 2.6-3.1V2.5z"/></svg>}</a>)}</nav></div>
+    <nav className="registration-footer-link-groups" aria-label="Footer navigation">
+     <div><h3>PROPERTIES</h3><a href="/#properties">All Properties</a><a href="/#categories">Homes & Apartments</a><a href="/#categories">Land & Plots</a><a href="/#categories">Luxury Homes</a></div>
+     <div><h3>SERVICES</h3><a href="/#services">Property Sales</a><a href="/#services">Property Rentals</a><a href="/contact">Investment Advisory</a><a href="/#inspection">Book an Inspection</a></div>
+     <div><h3>COMPANY</h3><a href="/#why">About G-BEST</a><a href="/#why">Why Choose Us</a><a href="/contact">Contact</a></div>
+     <div><h3>SUPPORT</h3><a href="/contact">Contact Support</a><a href="/client-registration">Register as a Client</a><a href="/client-login">Client Login</a></div>
+     <div><h3>LOCATIONS</h3><a href="/#properties">Benin City</a><a href="/#properties">Lagos</a><a href="/#properties">Abuja</a><a href="/#properties">Port Harcourt</a></div>
+    </nav>
+    <div className="registration-footer-bottom"><span>© {new Date().getFullYear()} {companyName}. All rights reserved.</span><span>{brand.cacRegistrationNumber?"CAC Reg. No. "+brand.cacRegistrationNumber+" · ":""}Privacy Policy · Terms of Use</span><span>Made for the Nigerian Property Journey</span></div>
    </div>
-   <div className="registration-footer-bottom"><span>© {new Date().getFullYear()} {companyName}. All rights reserved.</span><span>PRIVATE CLIENT SERVICES <i>·</i> NIGERIA</span><a href="/">VISIT WEBSITE</a></div>
   </footer> </main>
 }
