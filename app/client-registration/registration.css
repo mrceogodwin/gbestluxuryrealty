@@ -276,3 +276,21 @@
 @media(prefers-reduced-motion:no-preference){
  .registration-footer-social nav a{transition:background .18s,border-color .18s,color .18s}
 }
+
+
+/* Footer social links: restrained, recognizable brand marks only */
+.registration-footer-social nav{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+.registration-footer-social nav a{
+ width:32px;height:32px;min-width:32px;padding:0;display:inline-flex;align-items:center;justify-content:center;
+ border:1px solid rgba(213,189,120,.28);border-radius:50%;background:rgba(255,255,255,.025);
+ color:#e8e4d5;font-size:0;line-height:0;transition:background .18s,border-color .18s,color .18s,transform .18s
+}
+.registration-footer-social nav a svg{display:block;width:15px;height:15px;flex:0 0 15px}
+.registration-footer-social nav a b{display:none}
+.registration-footer-social nav a:hover{background:rgba(213,189,120,.13);border-color:#d5bd78;color:#d5bd78;transform:translateY(-1px)}
+.registration-footer-contact>a{gap:0}
+@media(max-width:560px){
+ .registration-footer-social nav{gap:9px}
+ .registration-footer-social nav a{width:30px;height:30px;min-width:30px}
+ .registration-footer-social nav a svg{width:14px;height:14px;flex-basis:14px}
+}
