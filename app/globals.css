@@ -7360,3 +7360,63 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-inspection-action>.navbtn{padding:0 5px!important;font-size:5.7px!important}
  .gbest-site-root .gbest-inspection-action .gbest-header-menu-toggle{width:22px!important;min-width:22px!important}
 }
+
+
+/* Property film carousel: place as its own section before FOLLOW THE G-BEST JOURNEY. */
+.gbest-site-root .gbest-property-film-section{
+  width:100%!important;max-width:1120px!important;margin:0 auto!important;
+  padding:42px 24px 38px!important;box-sizing:border-box!important;
+}
+.gbest-site-root .gbest-property-film-heading{
+  width:min(100%,860px)!important;margin:0 auto 16px!important;
+  display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:20px!important;
+}
+.gbest-site-root .gbest-property-film-heading h2{
+  font-size:clamp(24px,3vw,34px)!important;line-height:1.08!important;margin:0!important;
+}
+.gbest-site-root .gbest-property-film-heading>div:first-child>span{
+  display:block!important;margin-top:7px!important;font-size:11px!important;
+}
+.gbest-site-root .gbest-property-film-card{
+  width:min(100%,860px)!important;margin:0 auto!important;overflow:hidden!important;
+  border:1px solid rgba(224,199,145,.42)!important;border-radius:20px!important;
+  background:#07170f!important;box-shadow:0 12px 34px rgba(0,0,0,.22)!important;
+}
+.gbest-site-root .gbest-property-film-player{
+  width:100%!important;aspect-ratio:16/7!important;max-height:360px!important;
+  overflow:hidden!important;border-radius:19px 19px 0 0!important;background:#020704!important;
+}
+.gbest-site-root .gbest-property-film-player video,
+.gbest-site-root .gbest-property-film-player iframe{
+  display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;border:0!important;
+}
+.gbest-site-root .gbest-property-film-meta{
+  min-height:0!important;padding:13px 19px!important;display:flex!important;
+  flex-direction:row!important;align-items:center!important;justify-content:space-between!important;
+  gap:14px!important;text-align:left!important;background:linear-gradient(90deg,#102b1d,#091a11)!important;
+}
+.gbest-site-root .gbest-property-film-meta>div{align-items:flex-start!important;min-width:0!important}
+.gbest-site-root .gbest-property-film-meta .eyebrow{margin:0 0 4px!important;font-size:7px!important}
+.gbest-site-root .gbest-property-film-meta h3{font-size:18px!important;line-height:1.12!important;margin:0 0 3px!important}
+.gbest-site-root .gbest-property-film-meta span{font-size:9px!important}
+.gbest-site-root .gbest-property-film-meta>strong{font-size:clamp(12px,1.5vw,16px)!important;white-space:nowrap!important}
+.gbest-site-root .gbest-property-film-pagination{margin-top:12px!important}
+.gbest-site-root .gbest-property-film-pagination button{border-radius:999px!important}
+@media(max-width:760px){
+ .gbest-site-root .gbest-property-film-section{padding:28px 14px 26px!important}
+ .gbest-site-root .gbest-property-film-heading{width:100%!important;align-items:center!important;margin-bottom:12px!important;gap:10px!important}
+ .gbest-site-root .gbest-property-film-heading h2{font-size:clamp(21px,6vw,28px)!important}
+ .gbest-site-root .gbest-property-film-heading>div:first-child>span{font-size:9px!important}
+ .gbest-site-root .gbest-property-film-controls{gap:7px!important}
+ .gbest-site-root .gbest-property-film-controls button{width:29px!important;height:29px!important}
+ .gbest-site-root .gbest-property-film-card{border-radius:15px!important}
+ .gbest-site-root .gbest-property-film-player{aspect-ratio:16/9!important;max-height:230px!important;border-radius:14px 14px 0 0!important}
+ .gbest-site-root .gbest-property-film-meta{padding:10px 12px!important;gap:8px!important}
+ .gbest-site-root .gbest-property-film-meta h3{font-size:15px!important}
+ .gbest-site-root .gbest-property-film-meta>strong{font-size:10px!important}
+}
+@media(max-width:420px){
+ .gbest-site-root .gbest-property-film-section{padding-left:10px!important;padding-right:10px!important}
+ .gbest-site-root .gbest-property-film-meta{align-items:flex-start!important;flex-direction:column!important;gap:6px!important}
+ .gbest-site-root .gbest-property-film-meta>strong{white-space:normal!important}
+}
