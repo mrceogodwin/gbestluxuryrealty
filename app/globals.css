@@ -8091,3 +8091,56 @@ body:has(.gbest-site-root){background:#e9eee7!important}
 .gbest-site-root .section.booking#inspection{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:0;padding-top:clamp(28px,4vw,54px);padding-bottom:clamp(34px,5vw,64px)}
 .gbest-site-root .section.booking#inspection>.formbox{width:min(100%,900px);max-width:900px;margin:0 auto}
 @media(max-width:760px){.gbest-site-root .section.booking#inspection{padding-top:24px;padding-bottom:32px}.gbest-site-root .section.booking#inspection>.formbox{width:100%}}
+
+
+/* G-BEST Inspection Desk — enforce readable, high-contrast typography throughout */
+.gbest-site-root #inspection .formbox,
+.gbest-site-root #inspection .formbox *{text-shadow:none}
+.gbest-site-root #inspection .formbox{color:#fff9ec!important}
+.gbest-site-root #inspection .inspection-card-heading .eyebrow,
+.gbest-site-root #inspection .inspection-card-heading>div>p:first-child{color:#f0d99f!important;opacity:1!important;font-weight:800!important}
+.gbest-site-root #inspection .inspection-card-heading h3{color:#fffdf5!important;opacity:1!important}
+.gbest-site-root #inspection .inspection-card-heading>div>p:last-child{color:#e2e9df!important;opacity:1!important;font-size:12px!important}
+.gbest-site-root #inspection .inspection-secure-label{color:#f3dfad!important;border-color:#bca46d!important;opacity:1!important}
+.gbest-site-root #inspection .formbox form label,
+.gbest-site-root #inspection .formbox form>label,
+.gbest-site-root #inspection .formbox form .two>label{color:#fff4df!important;opacity:1!important;font-weight:750!important;font-size:12px!important}
+.gbest-site-root #inspection .formbox .field-hint,
+.gbest-site-root #inspection .formbox .fine{color:#e2eadf!important;opacity:1!important;font-size:11px!important;font-weight:500!important;line-height:1.5!important}
+.gbest-site-root #inspection .inspection-appointment-heading strong{color:#f3dfad!important;opacity:1!important;font-size:11px!important}
+.gbest-site-root #inspection .inspection-appointment-heading small{color:#e2eadf!important;opacity:1!important;font-size:11px!important}
+.gbest-site-root #inspection .inspection-access-status strong{color:#f1f7e6!important;opacity:1!important;font-size:10px!important}
+.gbest-site-root #inspection .inspection-access-status small{color:#e2eadf!important;opacity:1!important;font-size:11px!important}
+.gbest-site-root #inspection .formbox input:not([type=checkbox]),
+.gbest-site-root #inspection .formbox select,
+.gbest-site-root #inspection .formbox textarea{color:#142f20!important;background:#fffdf7!important;opacity:1!important;font-size:14px!important;font-weight:650!important;border-color:#c9bb98!important}
+.gbest-site-root #inspection .formbox input::placeholder,
+.gbest-site-root #inspection .formbox textarea::placeholder{color:#59695d!important;opacity:1!important;font-weight:500!important}
+.gbest-site-root #inspection .formbox input[readonly]{color:#203d2b!important;background:#e8eee6!important}
+.gbest-site-root #inspection .formbox select:disabled{color:#56675a!important;-webkit-text-fill-color:#56675a!important;opacity:1!important}
+.gbest-site-root #inspection .formbox .consent{color:#fff4df!important;opacity:1!important;font-size:12px!important;font-weight:600!important}
+.gbest-site-root #inspection .formbox .consent input{accent-color:#d6bd7c}
+.gbest-site-root #inspection .formbox .submit,
+.gbest-site-root #inspection .formbox .inspection-registration-cta{color:#183321!important;opacity:1!important;font-size:13px!important;font-weight:850!important}
+.gbest-site-root #inspection .formbox .status{color:#fff9e9!important;opacity:1!important;font-weight:700!important}
+.gbest-site-root #inspection .inspection-login-link,
+.gbest-site-root #inspection .inspection-login-link a{color:#f4dfaa!important;opacity:1!important;font-size:12px!important;font-weight:700!important}
+.gbest-site-root #inspection .gb-booking-calendar{color:#183a28!important}
+.gbest-site-root #inspection .gb-booking-calendar-head strong{color:#183a28!important;opacity:1!important;font-size:14px!important;font-weight:800!important}
+.gbest-site-root #inspection .gb-booking-calendar-head button{color:#173a28!important;opacity:1!important;font-weight:900!important}
+.gbest-site-root #inspection .gb-booking-calendar-head button:disabled{color:#68776b!important;opacity:.85!important}
+.gbest-site-root #inspection .gb-booking-weekday{color:#526657!important;opacity:1!important;font-size:11px!important;font-weight:800!important}
+.gbest-site-root #inspection .gb-booking-day{color:#173a28!important;-webkit-text-fill-color:#173a28!important;opacity:1!important;font-size:13px!important;font-weight:800!important}
+.gbest-site-root #inspection .gb-booking-day:disabled{color:#758176!important;-webkit-text-fill-color:#758176!important;opacity:1!important}
+.gbest-site-root #inspection .gb-booking-day.active,
+.gbest-site-root #inspection .gb-booking-day[aria-pressed=true]{color:#142d1e!important;-webkit-text-fill-color:#142d1e!important;opacity:1!important}
+.gbest-site-root #inspection .gb-booking-calendar .gb-booking-note{color:#405744!important;opacity:1!important;font-size:11px!important;font-weight:600!important}
+@media(max-width:600px){
+ .gbest-site-root #inspection .formbox form label{font-size:12px!important}
+ .gbest-site-root #inspection .formbox .field-hint,
+ .gbest-site-root #inspection .formbox .fine,
+ .gbest-site-root #inspection .inspection-appointment-heading small{font-size:11px!important}
+ .gbest-site-root #inspection .formbox input:not([type=checkbox]),
+ .gbest-site-root #inspection .formbox select,
+ .gbest-site-root #inspection .formbox textarea{font-size:16px!important}
+}
