@@ -7240,3 +7240,54 @@ body:has(.gbest-site-root){background:#e9eee7!important}
 @media(prefers-reduced-motion:reduce){
   .gbest-site-root .gbest-property-film-controls button{transition:none!important}
 }
+
+
+/* Header hamburger menu positioned immediately before Book an Inspection */
+.gbest-site-root .gbest-header-cta-group{
+  display:flex!important;align-items:center!important;gap:10px!important;
+}
+.gbest-site-root .gbest-header-menu-wrap{
+  position:relative!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;
+}
+.gbest-site-root .gbest-header-menu-toggle{
+  width:40px!important;height:40px!important;min-width:40px!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:5px!important;padding:0!important;
+  border:1px solid rgba(185,149,83,.65)!important;border-radius:4px!important;
+  background:#082d1e!important;color:#f2dfb1!important;cursor:pointer!important;
+  box-shadow:0 3px 10px rgba(0,0,0,.12)!important;
+}
+.gbest-site-root .gbest-header-menu-toggle span{
+  display:block!important;width:17px!important;height:2px!important;border-radius:2px!important;
+  background:currentColor!important;transition:transform .2s ease,opacity .2s ease!important;
+}
+.gbest-site-root .gbest-header-menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)!important}
+.gbest-site-root .gbest-header-menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0!important}
+.gbest-site-root .gbest-header-menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)!important}
+.gbest-site-root .gbest-header-menu-panel{
+  position:absolute!important;z-index:1000!important;top:calc(100% + 12px)!important;left:0!important;
+  width:240px!important;display:flex!important;flex-direction:column!important;
+  padding:9px!important;border:1px solid rgba(185,149,83,.55)!important;border-top:3px solid #b99553!important;
+  border-radius:4px!important;background:linear-gradient(145deg,#103a28,#061b12)!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.28)!important;text-align:left!important;
+}
+.gbest-site-root .gbest-header-menu-panel a{
+  display:flex!important;align-items:center!important;min-height:42px!important;padding:0 13px!important;
+  border-bottom:1px solid rgba(255,255,255,.09)!important;color:#f8f3e6!important;
+  font:700 10px/1.2 'DM Mono',monospace!important;letter-spacing:.08em!important;text-decoration:none!important;
+  transition:background .18s ease,color .18s ease!important;
+}
+.gbest-site-root .gbest-header-menu-panel a:last-child{border-bottom:0!important}
+.gbest-site-root .gbest-header-menu-panel a:hover{background:rgba(216,190,126,.13)!important;color:#e4c783!important}
+@media(max-width:760px){
+ .gbest-site-root .gbest-header-cta-group{gap:7px!important}
+ .gbest-site-root .gbest-header-menu-toggle{width:35px!important;height:35px!important;min-width:35px!important}
+ .gbest-site-root .gbest-header-menu-panel{left:auto!important;right:0!important;width:min(240px,calc(100vw - 32px))!important}
+}
+@media(max-width:420px){
+ .gbest-site-root .gbest-header-cta-group{gap:5px!important}
+ .gbest-site-root .gbest-header-menu-toggle{width:32px!important;height:32px!important;min-width:32px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .gbest-site-root .gbest-header-menu-toggle span,.gbest-site-root .gbest-header-menu-panel a{transition:none!important}
+}
