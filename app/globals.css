@@ -8224,3 +8224,25 @@ body:has(.gbest-site-root){background:#e9eee7!important}
     margin:20px auto 34px!important;
   }
 }
+
+
+/* Footer social row: icons only, on the exact footer background */
+.gbest-site-root .gbest-main-footer>.footer-community-panel{
+  width:100%!important;max-width:1240px!important;
+  margin:0 auto!important;padding:10px 0 24px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  border:0!important;border-radius:0!important;
+  background:transparent!important;box-shadow:none!important;
+}
+.gbest-site-root .gbest-main-footer>.footer-community-panel .social-platform-grid{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  flex-wrap:wrap!important;gap:13px!important;margin:0!important;
+}
+@media(max-width:760px){
+  .gbest-site-root .gbest-main-footer>.footer-community-panel{
+    width:100%!important;padding:8px 0 20px!important;
+  }
+  .gbest-site-root .gbest-main-footer>.footer-community-panel .social-platform-grid{
+    gap:10px!important;
+  }
+}
