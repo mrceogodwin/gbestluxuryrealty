@@ -8405,3 +8405,90 @@ body:has(.gbest-site-root){background:#e9eee7!important}
   .gbest-site-root #inspection .formbox .field-hint,
   .gbest-site-root #inspection .formbox .fine{font-size:13px!important}
 }
+
+
+/* Inspection form field titles and guidance: high-contrast, readable hierarchy */
+.gbest-site-root #inspection .formbox form label{
+  color:#fffdf4!important;
+  -webkit-text-fill-color:#fffdf4!important;
+  opacity:1!important;
+  font-family:'DM Sans',Arial,sans-serif!important;
+  font-size:14px!important;
+  font-weight:800!important;
+  line-height:1.45!important;
+  letter-spacing:.025em!important;
+}
+.gbest-site-root #inspection .formbox form label .inspection-field-label{
+  display:block!important;
+  width:100%!important;
+  margin:0 0 8px!important;
+  color:#fffdf4!important;
+  -webkit-text-fill-color:#fffdf4!important;
+  opacity:1!important;
+  font-family:'DM Sans',Arial,sans-serif!important;
+  font-size:14px!important;
+  font-weight:850!important;
+  line-height:1.4!important;
+  letter-spacing:.04em!important;
+  text-transform:uppercase!important;
+}
+.gbest-site-root #inspection .formbox form label .field-hint,
+.gbest-site-root #inspection .formbox form label small,
+.gbest-site-root #inspection .formbox form .field-hint{
+  display:block!important;
+  margin-top:7px!important;
+  color:#f4f5e9!important;
+  -webkit-text-fill-color:#f4f5e9!important;
+  opacity:1!important;
+  font-family:'DM Sans',Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:650!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
+}
+.gbest-site-root #inspection .formbox .inspection-appointment-heading strong{
+  color:#f7e7bd!important;
+  -webkit-text-fill-color:#f7e7bd!important;
+  opacity:1!important;
+  font-size:14px!important;
+  font-weight:900!important;
+}
+.gbest-site-root #inspection .formbox .inspection-appointment-heading small{
+  color:#f4f5e9!important;
+  -webkit-text-fill-color:#f4f5e9!important;
+  opacity:1!important;
+  font-size:13px!important;
+  font-weight:700!important;
+}
+.gbest-site-root #inspection .formbox .fine,
+.gbest-site-root #inspection .inspection-login-link,
+.gbest-site-root #inspection .inspection-login-link a{
+  color:#f4f5e9!important;
+  -webkit-text-fill-color:#f4f5e9!important;
+  opacity:1!important;
+  font-size:13px!important;
+  font-weight:650!important;
+  line-height:1.55!important;
+}
+.gbest-site-root #inspection .formbox input:not([type=checkbox]),
+.gbest-site-root #inspection .formbox select,
+.gbest-site-root #inspection .formbox textarea{
+  color:#173323!important;
+  -webkit-text-fill-color:#173323!important;
+  background:#fffef9!important;
+  opacity:1!important;
+  font-size:15px!important;
+  font-weight:700!important;
+}
+.gbest-site-root #inspection .formbox input::placeholder,
+.gbest-site-root #inspection .formbox textarea::placeholder{
+  color:#53675a!important;
+  -webkit-text-fill-color:#53675a!important;
+  opacity:1!important;
+  font-weight:600!important;
+}
+@media(max-width:600px){
+  .gbest-site-root #inspection .formbox form label .inspection-field-label{font-size:14px!important}
+  .gbest-site-root #inspection .formbox form label .field-hint,
+  .gbest-site-root #inspection .formbox form label small{font-size:13px!important}
+}
