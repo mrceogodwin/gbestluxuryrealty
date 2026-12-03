@@ -7953,3 +7953,135 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gb-booking-calendar-grid{gap:5px!important}
  .gbest-site-root .gb-booking-calendar-grid .gb-booking-day{border-radius:8px!important;font-size:10px!important}
 }
+
+
+/* G-BEST property films — clean ivory editorial treatment (replace dark showcase card) */
+.gbest-site-root .gbest-property-film-section{
+  width:min(1120px,calc(100% - 48px))!important;
+  max-width:1120px!important;
+  margin:42px auto 38px!important;
+  padding:26px 0 18px!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  color:#183a29!important;
+}
+.gbest-site-root .gbest-property-film-heading{
+  width:100%!important;
+  margin:0 0 17px!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:18px!important;
+  text-align:left!important;
+}
+.gbest-site-root .gbest-property-film-heading>div:first-child{
+  width:auto!important;
+  display:block!important;
+  text-align:left!important;
+}
+.gbest-site-root .gbest-property-film-heading .eyebrow{
+  display:block!important;
+  margin:0!important;
+  color:#987b43!important;
+  font:800 9px/1.3 'DM Mono',monospace!important;
+  letter-spacing:.2em!important;
+}
+.gbest-site-root .gbest-property-film-heading .eyebrow:before,
+.gbest-site-root .gbest-property-film-heading .eyebrow:after{display:none!important}
+.gbest-site-root .gbest-property-film-controls{display:flex!important;align-items:center!important;gap:9px!important;padding:0!important}
+.gbest-site-root .gbest-property-film-controls button{
+  width:34px!important;height:34px!important;
+  border:1px solid #d8d0bd!important;border-radius:50%!important;
+  background:#fff!important;color:#234632!important;
+  box-shadow:0 2px 5px rgba(31,55,38,.07)!important;
+  font:21px/1 Georgia,serif!important;
+}
+.gbest-site-root .gbest-property-film-controls button:hover{
+  background:#f0eadc!important;border-color:#bca574!important;color:#173b29!important;
+}
+.gbest-site-root .gbest-property-film-controls span{
+  color:#617064!important;font:700 9px/1 'DM Mono',monospace!important;
+}
+.gbest-site-root .gbest-property-film-controls i{color:#b49a67!important}
+.gbest-site-root .gbest-property-film-card{
+  width:100%!important;max-width:none!important;margin:0!important;
+  display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr)!important;
+  overflow:hidden!important;
+  border:1px solid #e4dfd3!important;border-radius:18px!important;
+  background:#fff!important;
+  box-shadow:0 8px 24px rgba(27,48,34,.07)!important;
+}
+.gbest-site-root .gbest-property-film-player{
+  width:100%!important;aspect-ratio:16/9!important;max-height:390px!important;
+  overflow:hidden!important;background:#eeeae1!important;border-radius:0!important;
+}
+.gbest-site-root .gbest-property-film-player video,
+.gbest-site-root .gbest-property-film-player iframe{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;border:0!important;background:#eeeae1!important;
+}
+.gbest-site-root .gbest-property-film-meta{
+  min-width:0!important;min-height:0!important;
+  display:flex!important;flex-direction:column!important;
+  align-items:flex-start!important;justify-content:center!important;
+  gap:10px!important;padding:24px!important;
+  border:0!important;border-left:1px solid #eee9de!important;
+  background:linear-gradient(145deg,#fffefa,#f7f5ef)!important;
+  text-align:left!important;
+}
+.gbest-site-root .gbest-property-film-meta>div{min-width:0!important}
+.gbest-site-root .gbest-property-film-meta .eyebrow{
+  margin:0 0 9px!important;color:#9b804b!important;
+  font:800 8px/1.2 'DM Mono',monospace!important;letter-spacing:.17em!important;
+}
+.gbest-site-root .gbest-property-film-meta h3{
+  margin:0 0 7px!important;color:#183a29!important;
+  font:500 clamp(20px,2.1vw,27px)/1.12 Georgia,'Times New Roman',serif!important;
+  letter-spacing:-.02em!important;
+}
+.gbest-site-root .gbest-property-film-meta span{
+  color:#68766a!important;font-size:11px!important;line-height:1.5!important;
+}
+.gbest-site-root .gbest-property-film-meta>strong{
+  display:block!important;margin-top:8px!important;
+  color:#244a34!important;font:800 clamp(14px,1.5vw,18px)/1.25 'DM Mono',monospace!important;
+  text-align:left!important;white-space:normal!important;
+}
+.gbest-site-root .gbest-property-film-pagination{
+  display:flex!important;justify-content:center!important;gap:7px!important;margin-top:14px!important;
+}
+.gbest-site-root .gbest-property-film-pagination button{
+  width:16px!important;height:4px!important;padding:0!important;
+  border:0!important;border-radius:999px!important;background:#d9ded5!important;
+}
+.gbest-site-root .gbest-property-film-pagination button.active{
+  width:30px!important;background:#b49a67!important;
+}
+@media(max-width:760px){
+ .gbest-site-root .gbest-property-film-section{
+   width:calc(100% - 28px)!important;margin:30px auto 28px!important;padding:14px 0 12px!important;
+ }
+ .gbest-site-root .gbest-property-film-heading{margin-bottom:12px!important;gap:10px!important}
+ .gbest-site-root .gbest-property-film-heading .eyebrow{font-size:8px!important;letter-spacing:.16em!important}
+ .gbest-site-root .gbest-property-film-controls{gap:6px!important}
+ .gbest-site-root .gbest-property-film-controls button{width:29px!important;height:29px!important;font-size:18px!important}
+ .gbest-site-root .gbest-property-film-controls span{font-size:8px!important}
+ .gbest-site-root .gbest-property-film-card{
+   grid-template-columns:minmax(0,1fr)!important;border-radius:14px!important;
+ }
+ .gbest-site-root .gbest-property-film-player{aspect-ratio:16/9!important;max-height:250px!important}
+ .gbest-site-root .gbest-property-film-meta{
+   padding:15px 16px!important;gap:6px!important;
+   border-left:0!important;border-top:1px solid #eee9de!important;
+   background:#fffefa!important;
+ }
+ .gbest-site-root .gbest-property-film-meta .eyebrow{margin-bottom:6px!important;font-size:7px!important}
+ .gbest-site-root .gbest-property-film-meta h3{font-size:19px!important;margin-bottom:4px!important}
+ .gbest-site-root .gbest-property-film-meta span{font-size:10px!important}
+ .gbest-site-root .gbest-property-film-meta>strong{margin-top:4px!important;font-size:13px!important}
+ .gbest-site-root .gbest-property-film-pagination{margin-top:11px!important}
+}
