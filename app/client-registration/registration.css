@@ -632,3 +632,55 @@
  .registration-site-brand b{font-size:10px}
  .registration-site-brand small{font-size:5.5px}
 }
+
+
+/* Registration page footer: use the homepage footer's exact full-width palette, layout and information styling */
+.client-registration-shell .registration-homepage-footer{
+ width:100vw!important;max-width:none!important;
+ margin:34px 0 0 calc(50% - 50vw)!important;
+ padding:32px max(22px,calc((100vw - 1240px)/2)) 18px!important;
+ box-sizing:border-box!important;
+ background:linear-gradient(130deg,#061f15,#0b3424 65%,#061e14)!important;
+ color:#f8f5e9!important;border:0!important;
+}
+.client-registration-shell .registration-homepage-footer .gbest-footer-standard{
+ width:100%!important;max-width:1240px!important;margin:0 auto!important;
+ display:grid!important;grid-template-columns:minmax(160px,1fr) minmax(0,3.4fr)!important;
+ gap:25px!important;align-items:start!important;
+}
+.client-registration-shell .registration-homepage-footer .gbest-footer-logo{
+ align-self:start!important;display:flex!important;align-items:center!important;gap:11px!important;
+ color:#fffdf6!important;text-decoration:none!important;
+}
+.client-registration-shell .registration-homepage-footer .gbest-lockup-mark{width:42px!important;height:38px!important;flex:0 0 42px!important;color:#e8c66f!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-logo-image{display:block!important;width:100%!important;max-width:190px!important;max-height:76px!important;object-fit:contain!important;object-position:left center!important}
+.client-registration-shell .registration-homepage-footer .gbest-lockup-type{display:grid!important;gap:5px!important}
+.client-registration-shell .registration-homepage-footer .gbest-lockup-type b{color:#fffdf6!important;font-size:15px!important;letter-spacing:.08em!important}
+.client-registration-shell .registration-homepage-footer .gbest-lockup-type small{color:#c3d3c3!important;font-size:7px!important;font-weight:800!important;letter-spacing:.18em!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{
+ display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important;
+}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups>div{display:grid!important;align-content:start!important;gap:9px!important;min-width:0!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups h3{
+ margin:0 0 4px!important;color:#e8c66f!important;font:800 8px 'DM Mono',monospace!important;letter-spacing:.12em!important;
+}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups a{
+ color:#d7e1d7!important;font-size:9px!important;line-height:1.4!important;text-decoration:none!important;
+}
+.client-registration-shell .registration-homepage-footer .gbest-footer-link-groups a:hover{color:#d8ef83!important}
+.client-registration-shell .registration-homepage-footer .gbest-footer-bottom{
+ grid-column:1/-1!important;display:flex!important;justify-content:space-between!important;gap:15px!important;
+ margin-top:10px!important;padding-top:15px!important;border-top:1px solid rgba(255,255,255,.17)!important;
+ color:#c1d0c2!important;font-size:8px!important;
+}
+@media(max-width:900px){
+ .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:760px){
+ .client-registration-shell .registration-homepage-footer{margin-top:28px!important;padding:26px 16px 15px!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-standard{grid-template-columns:1fr!important;gap:18px!important;text-align:center!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-logo{justify-content:center!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-logo-image{max-width:190px!important;max-height:74px!important;object-position:center!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-link-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;text-align:left!important}
+ .client-registration-shell .registration-homepage-footer .gbest-footer-bottom{flex-direction:column!important;gap:7px!important;text-align:center!important}
+}
