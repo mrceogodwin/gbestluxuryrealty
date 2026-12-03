@@ -736,3 +736,7 @@
  .registration-homepage-header .gbest-main-nav-links{gap:10px!important}
  .registration-homepage-header .gbest-main-nav-links a{font-size:7px!important}
 }
+
+/* Remove the unused right-hand ticker panel on the private client header. */
+.registration-homepage-header .gbest-header-ticker{grid-template-columns:auto minmax(0,1fr)!important}
+.registration-homepage-header .gbest-ticker-region{display:none!important}
