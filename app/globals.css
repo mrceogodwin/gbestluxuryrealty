@@ -7060,3 +7060,14 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-property-film-meta>strong{max-width:44%;font-size:13px;line-height:1.35}
 }
 @media(prefers-reduced-motion:reduce){.gbest-property-film-controls button{transition:none}}
+
+
+/* Distinguish live property listings and their asking prices in the moving header ticker. */
+.gbest-site-root .gbest-ticker-property-item{gap:8px!important}
+.gbest-site-root .gbest-ticker-property-item>i{color:#b99553!important;font-style:normal!important}
+.gbest-site-root .gbest-ticker-item-copy{display:inline-block}
+.gbest-site-root .gbest-ticker-property-price{display:inline-flex;align-items:center;padding:4px 7px;border:1px solid rgba(185,149,83,.45);border-radius:2px;background:rgba(185,149,83,.1);color:#8a6a32;font:700 8px/1 'DM Mono',monospace;letter-spacing:.02em}
+@media(max-width:760px){
+ .gbest-site-root .gbest-ticker-property-item{gap:6px!important;padding:0 13px!important}
+ .gbest-site-root .gbest-ticker-property-price{padding:3px 5px;font-size:7px}
+}
