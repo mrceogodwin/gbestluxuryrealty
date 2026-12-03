@@ -6407,3 +6407,25 @@ body:has(.gbest-site-root){background:#e9eee7!important}
  .gbest-site-root .gbest-main-nav-links a{font-size:7px!important}
  .gbest-site-root .gbest-main-nav-actions .navbtn{padding:0 6px!important;font-size:6px!important}
 }
+
+
+/* G-BEST header actions: keep both compact CTAs visible on mobile */
+@media(max-width:760px){
+ .gbest-site-root .gbest-main-nav-actions .nav-register{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:31px!important;height:31px!important;padding:0 8px!important;
+  border:1px solid rgba(232,198,111,.72)!important;border-radius:4px!important;
+  background:transparent!important;color:#f6f2e6!important;
+  font-size:7px!important;font-weight:800!important;line-height:1!important;
+  white-space:nowrap!important;visibility:visible!important;opacity:1!important;
+ }
+ .gbest-site-root .gbest-main-nav-actions .navbtn{
+  min-height:31px!important;height:31px!important;padding:0 8px!important;
+  font-size:7px!important;white-space:nowrap!important;
+ }
+}
+@media(max-width:380px){
+ .gbest-site-root .gbest-main-nav-actions{gap:4px!important}
+ .gbest-site-root .gbest-main-nav-actions .nav-register,
+ .gbest-site-root .gbest-main-nav-actions .navbtn{padding:0 5px!important;font-size:6px!important}
+}
